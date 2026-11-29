@@ -343,7 +343,7 @@ T = {
   "title": "Ferestre, uși, rulouri și închideri din aluminiu în Cipru | Inonda LTD",
   "desc": "Furnizare și montaj de ferestre din aluminiu cu barieră termică, uși glisante și glisante cu ridicare, rulouri, închideri de terase, pergole bioclimatice și balustrade în tot Ciprul.",
   "h1": "Lucrări din aluminiu",
-  "lead": "Sisteme din aluminiu la comandă, furnizate și montate de o singură echipă, cu materiale, manoperă și TVA într-un singur preț.",
+  "lead": "Sisteme din aluminiu la comandă, furnizate și montate de o singură echipă, cu materiale și manoperă într-un singur preț.",
   "intro": "Facem vizita la fața locului, măsurăm, furnizăm și montăm sisteme din aluminiu pentru apartamente, case și firme, apoi demontăm și ridicăm tâmplăria veche.",
   "scope": [
     ("Ferestre și uși", ["Ferestre batante și oscilobatante cu barieră termică", "Uși de intrare și de balcon batante", "Geam dublu și low-E", "Plase de țânțari"]),
@@ -351,7 +351,7 @@ T = {
     ("Rulouri și umbrire", ["Rulouri din aluminiu izolate", "Acționare manuală sau motorizată", "Obloane din aluminiu cu lamele", "Pergole bioclimatice cu lamele"]),
     ("Închideri și balustrade", ["Închideri de terase și balcoane", "Cortine de sticlă glisante fără ramă", "Balustrade din aluminiu și sticlă", "Porți și panouri de gard"]),
   ],
-  "notes": ["Furnizăm noi toate sistemele și materialele, așa că o singură echipă răspunde de la măsurare până la predare.", "Planifică bugetul pe m² pe inonda.homes: materiale, manoperă și TVA 19% într-un singur tarif."],
+  "notes": ["Furnizăm noi toate sistemele și materialele, așa că o singură echipă răspunde de la măsurare până la predare.", "Planifică bugetul pe m² pe inonda.homes: materiale și manoperă într-un singur tarif."],
   "faqs": [
     ("Merită aluminiul cu barieră termică în Cipru?", "Da. Bariera izolantă din profil reduce căldura vara și condensul iarna, deci și costurile cu aerul condiționat."),
     ("Pot cumpăra eu aluminiul și voi să-l montați?", "Nu. Furnizăm noi toate profilele, sticla și feroneria, astfel încât sistemul, montajul și garanția manoperei să vină de la o singură firmă."),
@@ -371,7 +371,7 @@ T = {
     ("HPL compact", ["Cabine de toaletă și duș", "Compartimentări și bănci pentru vestiare", "Dulapuri și protecție pentru pereți", "Glafuri și blaturi"]),
     ("Finisaje", ["Profile de margine și de colț", "Decupaje pentru prize și accesorii", "Potrivirea culorilor între panouri", "Demontarea placării vechi"]),
   ],
-  "notes": ["Pe fațade folosim doar HPL pentru exterior, care își păstrează culoarea sub soarele puternic al Ciprului.", "Planifică bugetul pe m² pe inonda.homes: materiale, manoperă și TVA 19% într-un singur tarif."],
+  "notes": ["Pe fațade folosim doar HPL pentru exterior, care își păstrează culoarea sub soarele puternic al Ciprului.", "Planifică bugetul pe m² pe inonda.homes: materiale și manoperă într-un singur tarif."],
   "faqs": [
     ("Ce este HPL?", "Laminat de înaltă presiune: straturi de hârtie și rășină presate într-un panou dens și durabil, cu suprafață decorativă. HPL compact este masiv pe toată grosimea și rezistent la apă."),
     ("Se poate folosi HPL la exterior?", "Da. HPL-ul pentru exterior pe o substructură ventilată din aluminiu este făcut pentru fațade și rezistă la UV, ploaie și variații de temperatură."),
@@ -391,7 +391,7 @@ T = {
     ("Panouri acustice și 3D", ["Panouri acustice cu lamele pe suport de pâslă", "Birouri, studiouri și home cinema", "Panouri decorative 3D texturate", "Pereți pentru tăblia patului și recepții"]),
     ("Pregătire și finisaje", ["Verificarea și nivelarea pereților", "Integrarea benzilor LED", "Decupaje pentru prize și întrerupătoare", "Demontarea panourilor vechi sau a tapetului"]),
   ],
-  "notes": ["Panourile acustice cu lamele reduc vizibil ecoul în spațiile deschise și birourile cu pardoseli dure.", "Planifică bugetul pe m² pe inonda.homes: materiale, manoperă și TVA 19% într-un singur tarif."],
+  "notes": ["Panourile acustice cu lamele reduc vizibil ecoul în spațiile deschise și birourile cu pardoseli dure.", "Planifică bugetul pe m² pe inonda.homes: materiale și manoperă într-un singur tarif."],
   "faqs": [
     ("Se pot monta panourile peste faianță sau vopsea veche?", "De obicei da, dacă peretele este solid și destul de drept. Verificăm întâi suprafața și o nivelăm unde este nevoie."),
     ("Sunt plăcile PVC marmorate potrivite pentru baie?", "Da. Sunt rezistente la apă și nu au rosturi, deci se curăță ușor."),
@@ -461,11 +461,11 @@ T = {
   ],
   "p_title": "Promisiunile noastre", "p_text": "Se aplică fiecărei lucrări, mari sau mici.",
   "pay_title": "Plăți",
-  "pay": ["Reparații pe contract: plata la final, prin transfer bancar, card sau numerar cu chitanță.", "Proiecte: avans pentru comanda materialelor, apoi plăți pe etape finalizate.", "Factură cu TVA pentru fiecare lucrare."],
+  "pay": ["Reparații pe contract: plata la final, prin transfer bancar, card sau numerar cu chitanță.", "Proiecte: avans pentru comanda materialelor, apoi plăți pe etape finalizate.", "Factură pentru fiecare lucrare."],
   "faqs": [
     ("Ce se întâmplă dacă lucrarea se dovedește mai mare decât era estimat?", "Ne oprim, vă arătăm în fotografii ce am găsit și agreăm în scris orice modificare înainte de a continua."),
     ("Ce acoperă garanția?", "Defectele cauzate de manopera noastră. Dacă ceva făcut de noi cedează, revenim și reparăm gratuit."),
-    ("Emiteți facturi cu TVA?", "Da, ca firmă înregistrată în Cipru facturăm fiecare lucrare."),
+    ("Emiteți facturi?", "Da, ca firmă înregistrată în Cipru facturăm fiecare lucrare."),
   ],
 },
 "areas": {
@@ -515,7 +515,7 @@ T = {
     ("Oferte și prețuri", [
       ("Oferta este gratuită?", "Descrieți proiectul. Vă explicăm anticipat evaluarea și eventualele costuri ale vizitei, apoi oferim o propunere scrisă pentru lucrările convenite."),
       ("Puteți face ofertă după fotografii?", "Pentru lucrări simple, adesea da. Pentru renovări și infiltrații trebuie să venim și să măsurăm."),
-      ("Prețurile includ materialele?", "Oferta precizează clar ce include: manoperă, materiale, evacuarea molozului și TVA."),
+      ("Prețurile includ materialele?", "Oferta precizează clar ce include: manoperă, materiale și evacuarea molozului."),
       ("Analizați liste de reparații?", "Trimiteți lista completă a reparațiilor și îmbunătățirilor. Analizăm cerințele și vă explicăm următorii pași."),
     ]),
     ("Lucrările", [
@@ -527,7 +527,7 @@ T = {
     ("Plăți și garanție", [
       ("Cum plătesc?", "Prin transfer bancar, card sau numerar cu chitanță. Proiectele se plătesc în tranșe, în funcție de lucrarea finalizată."),
       ("Oferiți garanție?", "Da, garanție scrisă pentru manoperă (minimum 6 luni), plus garanția producătorului pentru produsele furnizate."),
-      ("Emiteți facturi?", "Da, factură cu TVA pentru fiecare lucrare."),
+      ("Emiteți facturi?", "Da, factură pentru fiecare lucrare."),
     ]),
     ("Proprietari și chiriași", [
       ("Locuiesc în străinătate. Mă puteți ajuta?", "Da. Putem păstra cheile, putem fi prezenți în numele dumneavoastră și vă trimitem rapoarte foto și video."),

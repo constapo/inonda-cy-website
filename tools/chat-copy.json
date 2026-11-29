@@ -17,7 +17,7 @@
         "action": "contact"
       },
       "vat": {
-        "text": "Όλες οι τιμές υπηρεσιών, ελάχιστες χρεώσεις, μετακινήσεις και εύρη εκτίμησης περιλαμβάνουν 19% ΦΠΑ. Η ανάλυση εμφανίζει ξεχωριστά τον ΦΠΑ που ήδη περιλαμβάνεται. Δεν προστίθεται ξανά στο τέλος.",
+        "text": "Όλες οι τιμές υπηρεσιών, ελάχιστες χρεώσεις, μετακινήσεις και εύρη εκτίμησης εμφανίζονται ολοκληρωμένα. Δεν προστίθεται τίποτα στο τέλος.",
         "label": "Δείτε την ανάλυση",
         "action": "estimate"
       },
@@ -32,12 +32,12 @@
         "action": "property"
       },
       "budget": {
-        "text": "Το ακίνητό σας: κατοικία · Λευκωσία · 100 m². Το τρέχον σχέδιο είναι 345 € – 525 € εφάπαξ (κεντρική εκτίμηση 433,95 €). Όλα τα ποσά περιλαμβάνουν 19% ΦΠΑ. Το εύρος βασίζεται στις επιλογές και παραδοχές σας. Η INONDA πρέπει να αξιολογήσει το ακίνητο και να συμφωνηθεί γραπτή προσφορά.",
+        "text": "Το ακίνητό σας: κατοικία · Λευκωσία · 100 m². Το τρέχον σχέδιο είναι 345 € – 525 € εφάπαξ (κεντρική εκτίμηση 433,95 €). Το εύρος βασίζεται στις επιλογές και παραδοχές σας. Η INONDA πρέπει να αξιολογήσει το ακίνητο και να συμφωνηθεί γραπτή προσφορά.",
         "label": "Προβολή της εκτίμησής μου",
         "action": "estimate"
       },
       "property": {
-        "text": "Επιλέξτε Κατοικία για διαμέρισμα, βίλα ή σπίτι και Επαγγελματικό για γραφείο, κατάστημα ή κοινόχρηστο χώρο. Οι εμφανιζόμενες τιμές και τα ελάχιστα αντιστοιχούν στον επιλεγμένο τύπο και περιλαμβάνουν 19% ΦΠΑ.",
+        "text": "Επιλέξτε Κατοικία για διαμέρισμα, βίλα ή σπίτι και Επαγγελματικό για γραφείο, κατάστημα ή κοινόχρηστο χώρο. Οι εμφανιζόμενες τιμές και τα ελάχιστα αντιστοιχούν στον επιλεγμένο τύπο.",
         "label": "Επιλογή τύπου ακινήτου",
         "action": "property"
       },
@@ -47,7 +47,7 @@
         "action": "services"
       },
       "renovation": {
-        "text": "Ανακαινίζουμε κουζίνες, μπάνια και ολόκληρα σπίτια, και αναλαμβάνουμε βαψίματα, γυψοσανίδες, δάπεδα και πλακάκια, πόρτες, αλουμίνια, επενδύσεις HPL και διακοσμητικά πάνελ. Ο υπολογιστής στο inonda.homes δίνει εύρος τιμής με υλικά, τοποθέτηση και ΦΠΑ 19%. Η INONDA το επιβεβαιώνει με γραπτή προσφορά μετά από αυτοψία.",
+        "text": "Ανακαινίζουμε κουζίνες, μπάνια και ολόκληρα σπίτια, και αναλαμβάνουμε βαψίματα, γυψοσανίδες, δάπεδα και πλακάκια, πόρτες, αλουμίνια, επενδύσεις HPL και διακοσμητικά πάνελ. Ο υπολογιστής στο inonda.homes δίνει εύρος τιμής με υλικά και τοποθέτηση. Η INONDA το επιβεβαιώνει με γραπτή προσφορά μετά από αυτοψία.",
         "label": "Δείτε την ανακαίνιση",
         "action": "services"
       },
@@ -67,7 +67,7 @@
         "action": "services"
       },
       "save": {
-        "text": "Αποθηκεύστε έως τρία σενάρια στον φυλλομετρητή για σύγκριση. Η λήψη σχεδίου περιλαμβάνει υπηρεσίες, ποσότητες, τιμές, ΦΠΑ και εξαιρέσεις. Μπορείτε επίσης να εκτυπώσετε ή να αποθηκεύσετε PDF και να μοιραστείτε το σχέδιο με την INONDA.",
+        "text": "Αποθηκεύστε έως τρία σενάρια στον φυλλομετρητή για σύγκριση. Η λήψη σχεδίου περιλαμβάνει υπηρεσίες, ποσότητες, τιμές και εξαιρέσεις. Μπορείτε επίσης να εκτυπώσετε ή να αποθηκεύσετε PDF και να μοιραστείτε το σχέδιο με την INONDA.",
         "label": "Πάρτε το σχέδιό σας μαζί",
         "action": "estimate"
       },
@@ -112,7 +112,7 @@
         "action": "contact"
       },
       "vat": {
-        "text": "All displayed service rates, minimum charges, travel allowances and estimate ranges include 19% VAT. The breakdown shows the included VAT separately. It is not added again at the end.",
+        "text": "All displayed service rates, minimum charges, travel allowances and estimate ranges are shown in full. Nothing is added at the end.",
         "label": "See my breakdown",
         "action": "estimate"
       },
@@ -127,12 +127,12 @@
         "action": "property"
       },
       "budget": {
-        "text": "For your residential property in Nicosia (100 m²), your current plan is €345 – €525 one-off (central allowance €433.95). All figures include 19% VAT. The range reflects your selected scope and assumptions; INONDA must assess the property and agree a written quote.",
+        "text": "For your residential property in Nicosia (100 m²), your current plan is €345 – €525 one-off (central allowance €433.95). The range reflects your selected scope and assumptions; INONDA must assess the property and agree a written quote.",
         "label": "View my estimate",
         "action": "estimate"
       },
       "property": {
-        "text": "Choose Residential for an apartment, villa or house, or Commercial for an office, shop or shared facility. The estimator shows the applicable rates and minimums for your selected property type, with 19% VAT included.",
+        "text": "Choose Residential for an apartment, villa or house, or Commercial for an office, shop or shared facility. The estimator shows the applicable rates and minimums for your selected property type.",
         "label": "Choose my property type",
         "action": "property"
       },
@@ -142,7 +142,7 @@
         "action": "services"
       },
       "renovation": {
-        "text": "We renovate kitchens, bathrooms and whole homes, and handle painting, gypsum board, flooring and tiling, doors, aluminium, HPL cladding and decorative panels. The planner on inonda.homes gives a price range with materials, installation and 19% VAT included. INONDA confirms it with a written offer after an inspection.",
+        "text": "We renovate kitchens, bathrooms and whole homes, and handle painting, gypsum board, flooring and tiling, doors, aluminium, HPL cladding and decorative panels. The planner on inonda.homes gives a price range with materials and installation included. INONDA confirms it with a written offer after an inspection.",
         "label": "Explore renovation",
         "action": "services"
       },
@@ -162,7 +162,7 @@
         "action": "services"
       },
       "save": {
-        "text": "Save up to three scenarios in your browser to compare plans. “Download my plan” includes your selected services, quantities, rates, VAT and exclusions. You can also print or save as PDF, then share your plan with INONDA when you contact the team.",
+        "text": "Save up to three scenarios in your browser to compare plans. “Download my plan” includes your selected services, quantities, rates and exclusions. You can also print or save as PDF, then share your plan with INONDA when you contact the team.",
         "label": "Take my plan with me",
         "action": "estimate"
       },
@@ -207,7 +207,7 @@
         "action": "contact"
       },
       "vat": {
-        "text": "Все тарифы, минимальные суммы, проезд и диапазоны включают НДС 19%. В детализации отдельно показан уже включённый НДС. Повторно он не добавляется.",
+        "text": "Все тарифы, минимальные суммы, проезд и диапазоны показаны полностью. В конце ничего не добавляется.",
         "label": "Посмотреть детализацию",
         "action": "estimate"
       },
@@ -222,12 +222,12 @@
         "action": "property"
       },
       "budget": {
-        "text": "Ваш объект: жилой · Никосия · 100 м². Текущий план: 345 € – 525 € разово (расчётная сумма 433,95 €). НДС 19% включён. Диапазон основан на выбранных работах и допущениях. Нужны осмотр INONDA и согласованное письменное предложение.",
+        "text": "Ваш объект: жилой · Никосия · 100 м². Текущий план: 345 € – 525 € разово (расчётная сумма 433,95 €). Диапазон основан на выбранных работах и допущениях. Нужны осмотр INONDA и согласованное письменное предложение.",
         "label": "Посмотреть мой расчёт",
         "action": "estimate"
       },
       "property": {
-        "text": "Выберите жилой объект для квартиры, виллы или дома, коммерческий — для офиса, магазина или общего пространства. Цены и минимумы соответствуют выбранному типу и включают НДС 19%.",
+        "text": "Выберите жилой объект для квартиры, виллы или дома, коммерческий — для офиса, магазина или общего пространства. Цены и минимумы соответствуют выбранному типу.",
         "label": "Выбрать тип объекта",
         "action": "property"
       },
@@ -237,7 +237,7 @@
         "action": "services"
       },
       "renovation": {
-        "text": "Мы ремонтируем кухни, ванные и дома целиком, выполняем покраску, гипсокартон, полы и плитку, двери, алюминий, облицовку HPL и декоративные панели. Планировщик на inonda.homes показывает диапазон цен с материалами, монтажом и НДС 19%. INONDA подтверждает его письменным предложением после осмотра.",
+        "text": "Мы ремонтируем кухни, ванные и дома целиком, выполняем покраску, гипсокартон, полы и плитку, двери, алюминий, облицовку HPL и декоративные панели. Планировщик на inonda.homes показывает диапазон цен с материалами и монтажом. INONDA подтверждает его письменным предложением после осмотра.",
         "label": "Изучить ремонт",
         "action": "services"
       },
@@ -257,7 +257,7 @@
         "action": "services"
       },
       "save": {
-        "text": "Сохраните до трёх вариантов в браузере. Скачанный план включает услуги, объёмы, цены, НДС и исключения. Можно распечатать или сохранить PDF и передать INONDA.",
+        "text": "Сохраните до трёх вариантов в браузере. Скачанный план включает услуги, объёмы, цены и исключения. Можно распечатать или сохранить PDF и передать INONDA.",
         "label": "Сохранить мой план",
         "action": "estimate"
       },
@@ -302,7 +302,7 @@
         "action": "contact"
       },
       "vat": {
-        "text": "Усі тарифи, мінімальні суми, проїзд і діапазони включають ПДВ 19%. У деталізації окремо показано вже включений ПДВ. Повторно він не додається.",
+        "text": "Усі тарифи, мінімальні суми, проїзд і діапазони показано повністю. Наприкінці нічого не додається.",
         "label": "Переглянути деталізацію",
         "action": "estimate"
       },
@@ -317,12 +317,12 @@
         "action": "property"
       },
       "budget": {
-        "text": "Ваш об’єкт: житловий · Нікосія · 100 м². Поточний план: 345 € – 525 € разово (розрахункова сума 433,95 €). ПДВ 19% включено. Діапазон базується на обраних роботах і припущеннях. Потрібні огляд INONDA та узгоджена письмова пропозиція.",
+        "text": "Ваш об’єкт: житловий · Нікосія · 100 м². Поточний план: 345 € – 525 € разово (розрахункова сума 433,95 €). Діапазон базується на обраних роботах і припущеннях. Потрібні огляд INONDA та узгоджена письмова пропозиція.",
         "label": "Переглянути мій розрахунок",
         "action": "estimate"
       },
       "property": {
-        "text": "Оберіть житловий об’єкт для квартири, вілли або будинку, комерційний — для офісу, магазину чи спільного простору. Ціни й мінімуми відповідають типу та включають ПДВ 19%.",
+        "text": "Оберіть житловий об’єкт для квартири, вілли або будинку, комерційний — для офісу, магазину чи спільного простору. Ціни й мінімуми відповідають типу.",
         "label": "Обрати тип об’єкта",
         "action": "property"
       },
@@ -332,7 +332,7 @@
         "action": "services"
       },
       "renovation": {
-        "text": "Ми ремонтуємо кухні, ванні та будинки повністю, виконуємо фарбування, гіпсокартон, підлогу й плитку, двері, алюміній, облицювання HPL і декоративні панелі. Планувальник на inonda.homes показує діапазон цін із матеріалами, монтажем і ПДВ 19%. INONDA підтверджує його письмовою пропозицією після огляду.",
+        "text": "Ми ремонтуємо кухні, ванні та будинки повністю, виконуємо фарбування, гіпсокартон, підлогу й плитку, двері, алюміній, облицювання HPL і декоративні панелі. Планувальник на inonda.homes показує діапазон цін із матеріалами та монтажем. INONDA підтверджує його письмовою пропозицією після огляду.",
         "label": "Переглянути ремонт",
         "action": "services"
       },
@@ -352,7 +352,7 @@
         "action": "services"
       },
       "save": {
-        "text": "Збережіть до трьох варіантів у браузері. Завантажений план містить послуги, обсяги, ціни, ПДВ і винятки. Можна роздрукувати або зберегти PDF та передати INONDA.",
+        "text": "Збережіть до трьох варіантів у браузері. Завантажений план містить послуги, обсяги, ціни і винятки. Можна роздрукувати або зберегти PDF та передати INONDA.",
         "label": "Зберегти мій план",
         "action": "estimate"
       },
@@ -397,7 +397,7 @@
         "action": "contact"
       },
       "vat": {
-        "text": "כל התעריפים, חיובי המינימום, הנסיעות וטווחי ההערכה כוללים מע״מ 19%. הפירוט מציג בנפרד את המע״מ שכבר כלול. הוא אינו מתווסף שוב בסוף.",
+        "text": "כל התעריפים, חיובי המינימום, הנסיעות וטווחי ההערכה מוצגים במלואם. דבר אינו מתווסף בסוף.",
         "label": "הצגת הפירוט שלי",
         "action": "estimate"
       },
@@ -412,12 +412,12 @@
         "action": "property"
       },
       "budget": {
-        "text": "הנכס שלכם: מגורים · ניקוסיה · 100 מ״ר. התוכנית הנוכחית: 345 € – 525 € חד פעמי (אומדן מרכזי 433.95 €). כל הסכומים כוללים מע״מ 19%. הטווח מבוסס על ההיקף וההנחות שבחרתם. נדרשים בדיקת INONDA והצעה כתובה מוסכמת.",
+        "text": "הנכס שלכם: מגורים · ניקוסיה · 100 מ״ר. התוכנית הנוכחית: 345 € – 525 € חד פעמי (אומדן מרכזי 433.95 €). הטווח מבוסס על ההיקף וההנחות שבחרתם. נדרשים בדיקת INONDA והצעה כתובה מוסכמת.",
         "label": "הצגת ההערכה שלי",
         "action": "estimate"
       },
       "property": {
-        "text": "בחרו מגורים לדירה, וילה או בית, ומסחרי למשרד, חנות או שטח משותף. התעריפים והמינימום מתאימים לסוג הנבחר וכוללים מע״מ 19%.",
+        "text": "בחרו מגורים לדירה, וילה או בית, ומסחרי למשרד, חנות או שטח משותף. התעריפים והמינימום מתאימים לסוג הנבחר.",
         "label": "בחירת סוג הנכס שלי",
         "action": "property"
       },
@@ -427,7 +427,7 @@
         "action": "services"
       },
       "renovation": {
-        "text": "אנחנו משפצים מטבחים, חדרי רחצה ובתים שלמים, ומבצעים צביעה, גבס, ריצוף ואריחים, דלתות, אלומיניום, חיפוי HPL ופאנלים דקורטיביים. המתכנן באתר inonda.homes מציג טווח מחירים הכולל חומרים, התקנה ומע״מ 19%. INONDA מאשרת אותו בהצעה בכתב לאחר בדיקה.",
+        "text": "אנחנו משפצים מטבחים, חדרי רחצה ובתים שלמים, ומבצעים צביעה, גבס, ריצוף ואריחים, דלתות, אלומיניום, חיפוי HPL ופאנלים דקורטיביים. המתכנן באתר inonda.homes מציג טווח מחירים הכולל חומרים והתקנה. INONDA מאשרת אותו בהצעה בכתב לאחר בדיקה.",
         "label": "בדיקת אפשרויות שיפוץ",
         "action": "services"
       },
@@ -447,7 +447,7 @@
         "action": "services"
       },
       "save": {
-        "text": "שמרו עד שלושה תרחישים בדפדפן להשוואה. התוכנית להורדה כוללת שירותים, כמויות, תעריפים, מע״מ והחרגות. אפשר גם להדפיס או לשמור PDF ולשתף עם INONDA.",
+        "text": "שמרו עד שלושה תרחישים בדפדפן להשוואה. התוכנית להורדה כוללת שירותים, כמויות, תעריפים והחרגות. אפשר גם להדפיס או לשמור PDF ולשתף עם INONDA.",
         "label": "לקחת את התוכנית איתי",
         "action": "estimate"
       },
@@ -492,7 +492,7 @@
         "action": "contact"
       },
       "vat": {
-        "text": "Toate tarifele, minimele, deplasările și intervalele includ TVA 19%. Detalierea arată separat TVA deja inclus. Nu se adaugă din nou la final.",
+        "text": "Toate tarifele, minimele, deplasările și intervalele sunt afișate integral. Nu se adaugă nimic la final.",
         "label": "Vezi detalierea",
         "action": "estimate"
       },
@@ -507,12 +507,12 @@
         "action": "property"
       },
       "budget": {
-        "text": "Proprietatea ta: rezidențială · Nicosia · 100 m². Planul curent: 345 € – 525 € o singură dată (valoare centrală 433,95 €). Toate sumele includ TVA 19%. Intervalul reflectă lucrările și ipotezele selectate. Sunt necesare evaluarea INONDA și o ofertă scrisă agreată.",
+        "text": "Proprietatea ta: rezidențială · Nicosia · 100 m². Planul curent: 345 € – 525 € o singură dată (valoare centrală 433,95 €). Intervalul reflectă lucrările și ipotezele selectate. Sunt necesare evaluarea INONDA și o ofertă scrisă agreată.",
         "label": "Vezi estimarea mea",
         "action": "estimate"
       },
       "property": {
-        "text": "Alege Rezidențial pentru apartament, vilă sau casă și Comercial pentru birou, magazin sau spațiu comun. Tarifele și minimele corespund tipului și includ TVA 19%.",
+        "text": "Alege Rezidențial pentru apartament, vilă sau casă și Comercial pentru birou, magazin sau spațiu comun. Tarifele și minimele corespund tipului.",
         "label": "Alege tipul proprietății",
         "action": "property"
       },
@@ -522,7 +522,7 @@
         "action": "services"
       },
       "renovation": {
-        "text": "Renovăm bucătării, băi și case întregi și realizăm zugrăveli, gips-carton, pardoseli și faianță, uși, aluminiu, placări HPL și panouri decorative. Planificatorul de pe inonda.homes oferă un interval de preț cu materiale, montaj și TVA 19% incluse. INONDA îl confirmă printr-o ofertă scrisă după inspecție.",
+        "text": "Renovăm bucătării, băi și case întregi și realizăm zugrăveli, gips-carton, pardoseli și faianță, uși, aluminiu, placări HPL și panouri decorative. Planificatorul de pe inonda.homes oferă un interval de preț cu materiale și montaj incluse. INONDA îl confirmă printr-o ofertă scrisă după inspecție.",
         "label": "Explorează renovarea",
         "action": "services"
       },
@@ -542,7 +542,7 @@
         "action": "services"
       },
       "save": {
-        "text": "Salvează până la trei scenarii în browser. Planul descărcat include servicii, cantități, tarife, TVA și excluderi. Poți tipări sau salva PDF și trimite planul către INONDA.",
+        "text": "Salvează până la trei scenarii în browser. Planul descărcat include servicii, cantități, tarife și excluderi. Poți tipări sau salva PDF și trimite planul către INONDA.",
         "label": "Ia planul cu tine",
         "action": "estimate"
       },

@@ -343,7 +343,7 @@ T = {
   "title": "Aluminium Windows, Doors, Shutters & Enclosures in Cyprus | Inonda LTD",
   "desc": "Supply and installation of thermal-break aluminium windows, sliding and lift-and-slide doors, roller shutters, veranda enclosures, bioclimatic pergolas and railings across Cyprus.",
   "h1": "Aluminium works",
-  "lead": "Made-to-measure aluminium systems, supplied and fitted by one team, with materials, labour and VAT in one price.",
+  "lead": "Made-to-measure aluminium systems, supplied and fitted by one team, with materials and labour in one price.",
   "intro": "We survey, measure, supply and install aluminium systems for apartments, houses and businesses, and remove and dispose of the old frames.",
   "scope": [
     ("Windows & doors", ["Thermal-break casement and tilt-and-turn windows", "Hinged entrance and balcony doors", "Double and low-E glazing", "Fly screens"]),
@@ -351,7 +351,7 @@ T = {
     ("Shutters & shading", ["Insulated aluminium roller shutters", "Manual or motorised operation", "Aluminium louvred shutters", "Bioclimatic pergolas with louvres"]),
     ("Enclosures & railings", ["Veranda and balcony enclosures", "Frameless glass sliding curtains", "Aluminium and glass balustrades", "Gates and fencing panels"]),
   ],
-  "notes": ["We supply every system and material ourselves, so one team is responsible from measurement to handover.", "Plan your budget per m² at inonda.homes: materials, workmanship and 19% VAT are combined in one rate."],
+  "notes": ["We supply every system and material ourselves, so one team is responsible from measurement to handover.", "Plan your budget per m² at inonda.homes: materials and workmanship are combined in one rate."],
   "faqs": [
     ("Is thermal-break aluminium worth it in Cyprus?", "Yes. The insulating barrier in the frame cuts heat gain in summer and condensation in winter, which lowers air-conditioning costs."),
     ("Can I buy the aluminium myself and have you install it?", "No. We supply all profiles, glass and hardware ourselves, so the system, the installation and the workmanship guarantee come from one company."),
@@ -371,7 +371,7 @@ T = {
     ("Compact HPL", ["Toilet and shower cubicles", "Changing-room partitions and benches", "Lockers and wall protection", "Window sills and worktops"]),
     ("Finishing", ["Edge profiles and corner trims", "Cut-outs for sockets and fittings", "Matching colours across panels", "Removal of old cladding"]),
   ],
-  "notes": ["On facades we only use exterior-grade HPL, which keeps its colour in strong Cyprus sun.", "Plan your budget per m² at inonda.homes: materials, workmanship and 19% VAT are combined in one rate."],
+  "notes": ["On facades we only use exterior-grade HPL, which keeps its colour in strong Cyprus sun.", "Plan your budget per m² at inonda.homes: materials and workmanship are combined in one rate."],
   "faqs": [
     ("What is HPL?", "High-pressure laminate: layers of paper and resin pressed into a dense, durable panel with a decorative surface. Compact HPL is solid all the way through and waterproof."),
     ("Can HPL be used outside?", "Yes. Exterior-grade HPL on a ventilated aluminium subframe is made for facades and resists UV, rain and temperature changes."),
@@ -391,7 +391,7 @@ T = {
     ("Acoustic & 3D panels", ["Acoustic slat panels on felt backing", "Offices, studios and home cinemas", "3D textured decorative panels", "Headboard and reception walls"]),
     ("Preparation & finishing", ["Wall checks and levelling", "LED strip integration", "Socket and switch cut-outs", "Removal of old panels or wallpaper"]),
   ],
-  "notes": ["Acoustic slat panels noticeably reduce echo in open-plan rooms and offices with hard floors.", "Plan your budget per m² at inonda.homes: materials, workmanship and 19% VAT are combined in one rate."],
+  "notes": ["Acoustic slat panels noticeably reduce echo in open-plan rooms and offices with hard floors.", "Plan your budget per m² at inonda.homes: materials and workmanship are combined in one rate."],
   "faqs": [
     ("Can panels go over tiles or old paint?", "Usually yes, if the wall is sound and reasonably flat. We check the surface first and level it where needed."),
     ("Are PVC marble sheets suitable for bathrooms?", "Yes. They are waterproof and have no grout lines, so they are easy to keep clean."),
@@ -461,11 +461,11 @@ T = {
   ],
   "p_title": "Our promises", "p_text": "These apply to every job, large or small.",
   "pay_title": "Payments",
-  "pay": ["Contract repairs: payment on completion, by bank transfer, card or cash with receipt.", "Projects: a deposit to order materials, then stage payments tied to completed phases.", "VAT invoices issued for every job."],
+  "pay": ["Contract repairs: payment on completion, by bank transfer, card or cash with receipt.", "Projects: a deposit to order materials, then stage payments tied to completed phases.", "Invoices issued for every job."],
   "faqs": [
     ("What if the job turns out bigger than expected?", "We stop, show you what we found with photos and agree any change in writing before continuing."),
     ("What does the warranty cover?", "Defects caused by our workmanship. If something we did fails, we come back and fix it at no cost."),
-    ("Do you issue VAT invoices?", "Yes, as a registered Cyprus company we invoice every job."),
+    ("Do you issue invoices?", "Yes, as a registered Cyprus company we invoice every job."),
   ],
 },
 "areas": {
@@ -515,7 +515,7 @@ T = {
     ("Quotes & prices", [
       ("Is the quote free?", "Tell us about the work. We explain the inspection process and any applicable visit charge before proceeding and provide a written offer for the agreed scope."),
       ("Can you quote from photos?", "For simple jobs, often yes. For renovations and leaks we need to visit and measure."),
-      ("Do your prices include materials?", "The quote states clearly what's included: labour, materials, disposal and VAT."),
+      ("Do your prices include materials?", "The quote states clearly what's included: labour, materials and disposal."),
       ("Do you assess repair lists?", "Send us the complete list of repairs and property improvements. We assess the overall requirements and explain the suitable next steps."),
     ]),
     ("The work", [
@@ -527,7 +527,7 @@ T = {
     ("Payments & warranty", [
       ("How do I pay?", "Bank transfer, card or cash with receipt. Projects are paid in stages tied to completed work."),
       ("Do you give a warranty?", "Yes, a written warranty on workmanship (minimum 6 months), plus manufacturer warranties on supplied products."),
-      ("Do you issue invoices?", "Yes, VAT invoices for every job."),
+      ("Do you issue invoices?", "Yes, an invoice for every job."),
     ]),
     ("Owners & landlords", [
       ("I live abroad. Can you still help?", "Yes. We can hold keys, attend on your behalf and send photo and video reports."),
