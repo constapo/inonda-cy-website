@@ -799,6 +799,12 @@ def llms():
     lines.append(f"- [Custom carpentry]({CARPENTRY.url('en')}): Individual written quotations; ten detailed woodwork categories.")
     for category in CARPENTRY.CATEGORIES:
         lines.append(f"- [{category['label']['en']}]({CARPENTRY.url('en',category['id'])}): {category['description']['en']}")
+    lines += ["", "## Key facts",
+              "- INONDA LTD is a new Cyprus company (registration HE 490415). Slogan: \"Quality above all\".",
+              "- Three company websites: https://www.inonda.org/ (maintenance, repairs and renovation), https://www.inonda.site/ (property management) and https://www.inonda.homes/ (editable budget planner; its figures are planning estimates, not quotations).",
+              "- How we work: call, on-site inspection, then a written offer with the full final price. INONDA supplies all materials; customer-supplied materials are not accepted.",
+              "- We assess, quote and take on only jobs of more than one day of work. Small repairs, urgent repairs and jobs of a few minutes or hours are done only for customers with a maintenance contract. Quotations under a maintenance contract are free.",
+              "- Service area: all of Cyprus, mainly Nicosia, Larnaca and Limassol. Languages: Greek, English, Russian, Romanian; website also in Ukrainian and Hebrew."]
     lines += ["", "## Company", f"- [How we work]({url('en', 'how-we-work')})", f"- [Service areas]({url('en', 'service-areas')})", f"- [About]({url('en', 'about')})", f"- [FAQ]({url('en', 'faq')})", f"- [Contact]({url('en', 'contact')})"]
     return "\n".join(lines) + "\n"
 
@@ -872,7 +878,7 @@ def main():
     write("index.html", root_index())
     write("404.html", page_404())
     write("sitemap.xml", sitemap())
-    write("robots.txt", f"User-agent: *\nAllow: /\n\nSitemap: {BASE}/sitemap.xml\n")
+    write("robots.txt", open(os.path.join(ROOT, "build", "robots.txt"), encoding="utf-8").read())
     write("llms.txt", llms())
     print(f"built {n} pages")
 

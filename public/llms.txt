@@ -12,8 +12,8 @@ We answer and quote in Greek, English, Russian and Romanian (website also in Ukr
 - [Roof waterproofing & damp](https://www.inonda.org/en/roof-waterproofing-damp/): Flat roof and terrace waterproofing, insulation, leak tracing and lasting fixes for damp and mould.
 - [Plumbing](https://www.inonda.org/en/plumbing-services/): Leaks, blockages, water heaters, pumps, pipework and bathroom and kitchen fittings, done by licensed plumbers.
 - [Electrical works](https://www.inonda.org/en/electrical-services/): Fault finding, rewiring, panels, lighting, sockets and EV chargers, by licensed electricians with certificates.
-- [Small repairs under maintenance contract](https://www.inonda.org/en/contract-repairs/): Maintenance-contract customers only. The to-do list: doors, locks, shelves, furniture assembly, silicone, curtain rails, TV mounting and more.
-- [Urgent repairs under maintenance contract](https://www.inonda.org/en/emergency-repairs/): Maintenance-contract customers only. Burst pipes, leaks into neighbours, power failures, broken locks and storm damage, made safe fast.
+- [Property repairs and handyman work](https://www.inonda.org/en/contract-repairs/): The to-do list: doors, locks, shelves, furniture assembly, silicone, curtain rails, TV mounting and more.
+- [Urgent damage assessment and repairs](https://www.inonda.org/en/emergency-repairs/): Burst pipes, leaks into neighbours, power failures, broken locks and storm damage, made safe fast.
 - [Kitchen renovation](https://www.inonda.org/en/kitchen-renovation/): New kitchens designed and installed: cabinets, worktops, appliances, tiling, plumbing and lighting.
 - [Bathroom renovation](https://www.inonda.org/en/bathroom-renovation/): Complete bathrooms: waterproofing, pipework, walk-in showers, tiling, vanities and lighting.
 - [Complete home renovation](https://www.inonda.org/en/home-renovation/): Full refurbishments of apartments and houses: layouts, services, finishes, project-managed by one team.
@@ -24,6 +24,24 @@ We answer and quote in Greek, English, Russian and Romanian (website also in Ukr
 - [Aluminium works](https://www.inonda.org/en/aluminium-works/): Thermal-break windows, sliding doors, roller shutters, veranda enclosures, pergolas and railings in aluminium.
 - [HPL cladding](https://www.inonda.org/en/hpl-cladding/): HPL wall panelling, ventilated HPL facades and compact HPL partitions for homes and businesses.
 - [Decorative panels](https://www.inonda.org/en/decorative-panels/): PVC marble-effect sheets, WPC and fluted panels, acoustic slat walls and 3D decorative panels.
+- [Custom carpentry](https://www.inonda.org/en/carpentry/): Individual written quotations; ten detailed woodwork categories.
+- [Doors & Frames](https://www.inonda.org/en/carpentry/doors-frames/): Interior and exterior timber doors, frames and bespoke fittings
+- [Timber Windows & Shutters](https://www.inonda.org/en/carpentry/timber-windows-shutters/): Wooden windows, frames, shutters and restoration
+- [Kitchen & Utility Cabinets](https://www.inonda.org/en/carpentry/kitchen-utility-cabinets/): Custom kitchen units and made-to-measure utility storage
+- [Wardrobes & Storage](https://www.inonda.org/en/carpentry/wardrobes-storage/): Built-in wardrobes, closets, cupboards and storage
+- [Shelving & Fitted Furniture](https://www.inonda.org/en/carpentry/shelving-fitted-furniture/): Shelves, desks, bookcases and bespoke fitted furniture
+- [Wall Panelling & Decorative Trim](https://www.inonda.org/en/carpentry/wall-panelling-trim/): Wood wall panels, mouldings, skirting and decorative trim
+- [Stairs & Timber Balustrades](https://www.inonda.org/en/carpentry/stairs-balustrades/): Timber stair components, handrails and balustrades
+- [Outdoor Carpentry](https://www.inonda.org/en/carpentry/outdoor-carpentry/): Timber decking, pergolas, gates, fences and structures
+- [Carpentry Repairs & Alterations](https://www.inonda.org/en/carpentry/repairs-alterations/): Repairs, adjustments, restoration and modifications to existing woodwork
+- [Other Custom Carpentry](https://www.inonda.org/en/carpentry/custom-projects/): Describe a bespoke carpentry project not covered above
+
+## Key facts
+- INONDA LTD is a new Cyprus company (registration HE 490415). Slogan: "Quality above all".
+- Three company websites: https://www.inonda.org/ (maintenance, repairs and renovation), https://www.inonda.site/ (property management) and https://www.inonda.homes/ (editable budget planner; its figures are planning estimates, not quotations).
+- How we work: call, on-site inspection, then a written offer with the full final price. INONDA supplies all materials; customer-supplied materials are not accepted.
+- We assess, quote and take on only jobs of more than one day of work. Small repairs, urgent repairs and jobs of a few minutes or hours are done only for customers with a maintenance contract. Quotations under a maintenance contract are free.
+- Service area: all of Cyprus, mainly Nicosia, Larnaca and Limassol. Languages: Greek, English, Russian, Romanian; website also in Ukrainian and Hebrew.
 
 ## Company
 - [How we work](https://www.inonda.org/en/how-we-work/)

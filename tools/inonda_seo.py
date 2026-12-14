@@ -6,6 +6,7 @@ import re
 CONFIG = json.loads(Path(__file__).with_name('search-config.json').read_text())
 SOCIAL = json.loads(Path(__file__).with_name('social-links.json').read_text())
 ENTITY = 'https://www.inonda.site/#business'
+ROBOTS = 'index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1'
 LANGS = ['el', 'en', 'ru', 'uk', 'he', 'ro']
 
 
@@ -13,7 +14,8 @@ def business():
     return {
         '@type': 'LocalBusiness', '@id': ENTITY, 'name': 'INONDA LTD',
         'legalName': 'INONDA LTD', 'url': 'https://www.inonda.site/',
-        'description': 'Property management, maintenance, renovation and cleaning for residential and commercial properties across Cyprus. Call, inspection, then an agreed written offer.',
+        'description': 'Property management, maintenance, repairs and renovation for residential and commercial properties across Cyprus. Call, inspection, then an agreed written offer.',
+        'slogan': 'Quality above all',
         'logo': 'https://www.inonda.site/assets/logo.png',
         'telephone': '+35794091616', 'email': 'inonda2026@outlook.com',
         'identifier': {'@type': 'PropertyValue', 'propertyID': 'Cyprus company registration', 'value': 'HE490415'},
@@ -63,4 +65,12 @@ def enhance_seo(text, site, page=''):
             lang = re.search(r'data-golang=["\']([a-z]+)', tag).group(1)
             return re.sub(r'href=["\'][^"\']*["\']', f'href="/{lang}/{suffix}"', tag)
         text = re.sub(r'<a\b(?=[^>]*data-golang=["\'](?:el|en|ru|uk|he|ro)["\'])[^>]*>', lang_link, text)
+    # One full robots directive for every indexable page (search engines and AI answer engines).
+    text = re.sub(r'<meta\b(?=[^>]*\bname=["\']robots["\'])[^>]*>\s*', '', text, flags=re.I)
+    tags.append('<meta name="robots" content="noindex, follow">\n' if page.endswith('404.html') else f'<meta name="robots" content="{ROBOTS}">\n')
+    # Root language chooser: tell search engines which page serves each language.
+    if page == 'index.html' and 'hreflang=' not in text.split('</head>', 1)[0]:
+        base = {'site': 'https://www.inonda.site', 'org': 'https://www.inonda.org', 'homes': 'https://www.inonda.homes'}[site]
+        tags += [f'<link rel="alternate" hreflang="{l}" href="{base}/{l}/">\n' for l in LANGS]
+        tags.append(f'<link rel="alternate" hreflang="x-default" href="{base}/">\n')
     return text.replace('</head>', ''.join(tags) + '</head>', 1)
