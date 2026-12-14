@@ -803,7 +803,7 @@ def llms():
               "- INONDA LTD is a new Cyprus company (registration HE 490415). Slogan: \"Quality above all\".",
               "- Three company websites: https://www.inonda.org/ (maintenance, repairs and renovation), https://www.inonda.site/ (property management) and https://www.inonda.homes/ (editable budget planner; its figures are planning estimates, not quotations).",
               "- How we work: call, on-site inspection, then a written offer with the full final price. INONDA supplies all materials.",
-              "- Small jobs of a few hours are taken on only in the Nicosia district; elsewhere in Cyprus only larger jobs are taken on.",
+              "- Small jobs of a few hours outside the Nicosia district are charged travel costs on top of the job price.",
               "- Service area: all of Cyprus, mainly Nicosia, Larnaca and Limassol. Languages: Greek, English, Russian, Romanian; website also in Ukrainian and Hebrew."]
     lines += ["", "## Company", f"- [How we work]({url('en', 'how-we-work')})", f"- [Service areas]({url('en', 'service-areas')})", f"- [About]({url('en', 'about')})", f"- [FAQ]({url('en', 'faq')})", f"- [Contact]({url('en', 'contact')})"]
     return "\n".join(lines) + "\n"
