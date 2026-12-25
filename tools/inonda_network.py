@@ -18,7 +18,7 @@ from inonda_seo import enhance_seo
 ROOT = Path(__file__).resolve().parents[1]
 COPY = json.loads(Path(__file__).with_name('network-copy.json').read_text(encoding='utf-8'))
 SOCIAL = json.loads(Path(__file__).with_name('social-links.json').read_text(encoding='utf-8'))
-VERSION = '20261214-audit3'
+VERSION = '20261225-notice1'
 HOSTS = {'site': 'https://www.inonda.site', 'org': 'https://www.inonda.org', 'homes': 'https://www.inonda.homes'}
 
 
@@ -35,6 +35,11 @@ FLAGS = {
     'he': '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 160" preserveAspectRatio="xMidYMid slice"><path fill="#fff" d="M0 0h220v160H0z"/><path fill="#0038B8" d="M0 15h220v25H0zm0 105h220v25H0z"/><path fill="none" stroke="#0038B8" stroke-width="6" d="M110 50l26 45H84zm0 60L84 65h52z"/></svg>',
     'ro': '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 3 2" preserveAspectRatio="xMidYMid slice"><path fill="#002B7F" d="M0 0h1v2H0z"/><path fill="#FCD116" d="M1 0h1v2H1z"/><path fill="#CE1126" d="M2 0h1v2H2z"/></svg>',
 }
+
+
+# Greek pages only (owner, 25 Dec 2026). The estimator switches language in place,
+# so its single source page carries the notice and CSS shows it only for lang="el".
+NOTICE_EL = '<p class="inonda-notice" lang="el" data-no-i18n data-nosnippet>Σεβασμός σε όλους. Αν διαφωνείτε, παρακαλούμε επιλέξτε άλλη εταιρεία.</p>'
 
 
 def flag_img(code):
@@ -188,7 +193,7 @@ def enhance_html(text, site, page=''):
             return attrs + '>'
         text = re.sub(r'(<video\b(?=[^>]*\bcontrols)[^>]*)(>)', responsive_video, text)
     # Regeneration is idempotent; all original page text stays untouched.
-    text = re.sub(r'<!-- INONDA NETWORK (?:ASSETS|BAR|SECTION|SOCIAL|LANGUAGE) START -->.*?<!-- INONDA NETWORK (?:ASSETS|BAR|SECTION|SOCIAL|LANGUAGE) END -->', '', text, flags=re.S)
+    text = re.sub(r'<!-- INONDA NETWORK (?:ASSETS|BAR|SECTION|SOCIAL|LANGUAGE|NOTICE) START -->.*?<!-- INONDA NETWORK (?:ASSETS|BAR|SECTION|SOCIAL|LANGUAGE|NOTICE) END -->', '', text, flags=re.S)
     text = re.sub(r' data-inonda-site="(?:site|org|homes)"', '', text)
     text = re.sub(r'<body\b', f'<body data-inonda-site="{site}"', text, count=1)
     assets = './' if site == 'homes' else '/assets/'
@@ -199,6 +204,8 @@ def enhance_html(text, site, page=''):
     # Static sites use real equivalent-page URLs; the estimator changes in place.
     language = language_switcher(site, lang, language_targets(text))
     text = text.replace('<!-- INONDA NETWORK BAR END -->', '<!-- INONDA NETWORK BAR END -->' + language, 1)
+    if lang == 'el' or site == 'homes':
+        text = text.replace('<!-- INONDA NETWORK LANGUAGE END -->', '<!-- INONDA NETWORK LANGUAGE END --><!-- INONDA NETWORK NOTICE START -->' + NOTICE_EL + '<!-- INONDA NETWORK NOTICE END -->', 1)
     block = '<!-- INONDA NETWORK SECTION START -->' + section(site, lang, page) + '<!-- INONDA NETWORK SECTION END -->'
     if site == 'homes':
         text = text.replace('<section class="contact-section"', block + '<section class="contact-section"', 1)
@@ -228,6 +235,8 @@ def enhance_html(text, site, page=''):
 
 
 CSS = '''/* INONDA LTD: shared navigation and journeys, scoped to avoid site theme collisions. */
+.inonda-notice{display:none}
+html[lang=el] .inonda-notice{display:block;box-sizing:border-box;width:100%;max-width:none;margin:0;padding:9px 16px;background:#e4f3fb;color:#023e8a;font:600 14px/1.4 Arial,sans-serif;text-align:center}
 .inonda-language-bar{position:fixed;top:0;inset-inline-end:0;z-index:121;height:44px;display:flex;align-items:stretch;font:600 12px/1.2 Arial,sans-serif;color:#fff}
 .inonda-language-bar details,.inonda-language-bar details[open]{position:relative;display:flex;margin:0;padding:0;border:0;border-radius:0;background:none;box-shadow:none}
 .inonda-language-bar details>summary{box-sizing:border-box;margin:0;font:inherit;display:flex;align-items:center;gap:8px;height:100%;padding:0 18px;list-style:none;cursor:pointer;color:#fff;border-inline-start:1px solid #4777ac;letter-spacing:.04em;user-select:none}

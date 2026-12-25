@@ -1,4 +1,6 @@
 /* INONDA LTD: shared navigation and journeys, scoped to avoid site theme collisions. */
+.inonda-notice{display:none}
+html[lang=el] .inonda-notice{display:block;box-sizing:border-box;width:100%;max-width:none;margin:0;padding:9px 16px;background:#e4f3fb;color:#023e8a;font:600 14px/1.4 Arial,sans-serif;text-align:center}
 .inonda-language-bar{position:fixed;top:0;inset-inline-end:0;z-index:121;height:44px;display:flex;align-items:stretch;font:600 12px/1.2 Arial,sans-serif;color:#fff}
 .inonda-language-bar details,.inonda-language-bar details[open]{position:relative;display:flex;margin:0;padding:0;border:0;border-radius:0;background:none;box-shadow:none}
 .inonda-language-bar details>summary{box-sizing:border-box;margin:0;font:inherit;display:flex;align-items:center;gap:8px;height:100%;padding:0 18px;list-style:none;cursor:pointer;color:#fff;border-inline-start:1px solid #4777ac;letter-spacing:.04em;user-select:none}
