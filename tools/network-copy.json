@@ -21,7 +21,8 @@
     "contactTitle": "Book an inspection",
     "call": "Call",
     "follow": "Follow INONDA LTD",
-    "visitFee": "For jobs estimated at up to €1,000, the on-site quotation visit is free within 10 km of our office in Strovolos and costs €50 beyond 10 km. In Limassol, Larnaca, Agia Napa and Paphos, quotation visits for jobs up to €1,000 are charged; for work over €1,000, the quotation is included in the work. Please note: small jobs of a few hours outside the Nicosia district are charged travel costs on top of the job price. Quotations under a maintenance contract are completely free."
+    "visitFee": "For jobs estimated at up to €1,000, the on-site visit for a quotation or a diagnosis is free within 10 km of our office in Strovolos and costs from €50 beyond 10 km; the prices by city are at the bottom of the page. For work over €1,000, the quotation is included in the work. Please note: small jobs of a few hours outside the Nicosia district are charged travel costs on top of the job price. Quotations under a maintenance contract are completely free.",
+    "footerFees": "Visit fees for quotations and diagnostics outside Nicosia, per visit, for jobs up to €1,000: Larnaca €50 · Limassol €50 · Agia Napa €50 · Protaras €50 · Paralimni €50 · Paphos €120. Paid in advance; we send the payment details when you book."
   },
   "el": {
     "nav": "Ιστότοποι INONDA",
@@ -45,7 +46,8 @@
     "contactTitle": "Κλείστε επιθεώρηση",
     "call": "Κλήση",
     "follow": "Ακολουθήστε την INONDA LTD",
-    "visitFee": "Για εργασίες εκτιμώμενου κόστους έως €1.000, η επιτόπια επίσκεψη για προσφορά είναι δωρεάν σε απόσταση έως 10 χλμ. από το γραφείο μας στον Στρόβολο και κοστίζει €50 πέρα από τα 10 χλμ. Σε Λεμεσό, Λάρνακα, Αγία Νάπα και Πάφο, η επίσκεψη για προσφορά χρεώνεται για εργασίες έως €1.000· για εργασίες άνω των €1.000, η προσφορά περιλαμβάνεται στο έργο. Σημείωση: για μικρές εργασίες λίγων ωρών εκτός της επαρχίας Λευκωσίας χρεώνονται έξοδα μετακίνησης επιπλέον της τιμής της εργασίας. Οι προσφορές στο πλαίσιο συμβολαίου συντήρησης είναι εντελώς δωρεάν."
+    "visitFee": "Για εργασίες εκτιμώμενου κόστους έως €1.000, η επιτόπια επίσκεψη για προσφορά ή διάγνωση είναι δωρεάν σε απόσταση έως 10 χλμ. από το γραφείο μας στον Στρόβολο και κοστίζει από €50 πέρα από τα 10 χλμ.· οι τιμές ανά πόλη βρίσκονται στο κάτω μέρος της σελίδας. Για εργασίες άνω των €1.000, η προσφορά περιλαμβάνεται στο έργο. Σημείωση: για μικρές εργασίες λίγων ωρών εκτός της επαρχίας Λευκωσίας χρεώνονται έξοδα μετακίνησης επιπλέον της τιμής της εργασίας. Οι προσφορές στο πλαίσιο συμβολαίου συντήρησης είναι εντελώς δωρεάν.",
+    "footerFees": "Χρέωση επίσκεψης για προσφορά και διάγνωση εκτός Λευκωσίας, ανά επίσκεψη, για εργασίες έως €1.000: Λάρνακα €50 · Λεμεσός €50 · Αγία Νάπα €50 · Πρωταράς €50 · Παραλίμνι €50 · Πάφος €120. Προπληρώνεται· στέλνουμε τα στοιχεία πληρωμής όταν κλείνετε το ραντεβού."
   },
   "ru": {
     "nav": "Сайты INONDA",
@@ -69,7 +71,8 @@
     "contactTitle": "Заказать осмотр",
     "call": "Позвонить",
     "follow": "Подписывайтесь на INONDA LTD",
-    "visitFee": "Для работ оценочной стоимостью до €1 000 выезд на объект для подготовки сметы бесплатный в пределах 10 км от нашего офиса в Строволосе и стоит €50 за пределами 10 км. В Лимасоле, Ларнаке, Айя-Напе и Пафосе выезд для сметы на работы до €1 000 платный; для работ свыше €1 000 смета включена в стоимость работ. Обратите внимание: за небольшие работы на несколько часов за пределами района Никосии взимается плата за выезд сверх стоимости работ. Сметы по договору на обслуживание полностью бесплатны."
+    "visitFee": "Для работ оценочной стоимостью до €1 000 выезд на объект для сметы или диагностики бесплатный в пределах 10 км от нашего офиса в Строволосе и стоит от €50 за пределами 10 км; цены по городам указаны внизу страницы. Для работ свыше €1 000 смета включена в стоимость работ. Обратите внимание: за небольшие работы на несколько часов за пределами района Никосии взимается плата за выезд сверх стоимости работ. Сметы по договору на обслуживание полностью бесплатны.",
+    "footerFees": "Стоимость выезда для сметы и диагностики за пределами Никосии, за один выезд, для работ до €1 000: Ларнака €50 · Лимасол €50 · Айя-Напа €50 · Протарас €50 · Паралимни €50 · Пафос €120. Оплата заранее; реквизиты отправляем при записи."
   },
   "uk": {
     "nav": "Сайти INONDA",
@@ -93,7 +96,8 @@
     "contactTitle": "Замовити огляд",
     "call": "Зателефонувати",
     "follow": "Стежте за INONDA LTD",
-    "visitFee": "Для робіт орієнтовною вартістю до €1 000 виїзд на об’єкт для підготовки кошторису безкоштовний у межах 10 км від нашого офісу в Строволосі та коштує €50 за межами 10 км. У Лімасолі, Ларнаці, Айя-Напі та Пафосі виїзд для кошторису на роботи до €1 000 платний; для робіт понад €1 000 кошторис входить у вартість робіт. Зверніть увагу: за невеликі роботи на кілька годин за межами району Нікосії стягується плата за виїзд понад вартість робіт. Кошториси за договором на обслуговування повністю безкоштовні."
+    "visitFee": "Для робіт орієнтовною вартістю до €1 000 виїзд на об’єкт для кошторису або діагностики безкоштовний у межах 10 км від нашого офісу в Строволосі та коштує від €50 за межами 10 км; ціни за містами вказані внизу сторінки. Для робіт понад €1 000 кошторис входить у вартість робіт. Зверніть увагу: за невеликі роботи на кілька годин за межами району Нікосії стягується плата за виїзд понад вартість робіт. Кошториси за договором на обслуговування повністю безкоштовні.",
+    "footerFees": "Вартість виїзду для кошторису та діагностики за межами Нікосії, за один виїзд, для робіт до €1 000: Ларнака €50 · Лімасол €50 · Айя-Напа €50 · Протарас €50 · Паралімні €50 · Пафос €120. Оплата заздалегідь; реквізити надсилаємо під час запису."
   },
   "he": {
     "nav": "אתרי INONDA",
@@ -117,7 +121,8 @@
     "contactTitle": "תיאום בדיקת נכס",
     "call": "התקשרו",
     "follow": "עקבו אחרי INONDA LTD",
-    "visitFee": "לעבודות שעלותן המוערכת עד €1,000, ביקור בנכס לצורך הצעת מחיר הוא חינם במרחק של עד 10 ק״מ ממשרדנו בסטרובולוס ועולה €50 מעבר ל-10 ק״מ. בלימסול, לרנקה, איה נאפה ופאפוס, ביקור להצעת מחיר לעבודות עד €1,000 כרוך בתשלום; לעבודות מעל €1,000 הצעת המחיר כלולה בעבודה. לתשומת לבכם: בעבודות קטנות של כמה שעות מחוץ למחוז ניקוסיה נגבים דמי נסיעה בנוסף למחיר העבודה. הצעות מחיר במסגרת חוזה תחזוקה הן חינם לחלוטין."
+    "visitFee": "לעבודות שעלותן המוערכת עד €1,000, ביקור בנכס לצורך הצעת מחיר או אבחון הוא חינם במרחק של עד 10 ק״מ ממשרדנו בסטרובולוס ועולה החל מ-€50 מעבר ל-10 ק״מ; המחירים לפי עיר מופיעים בתחתית העמוד. לעבודות מעל €1,000 הצעת המחיר כלולה בעבודה. לתשומת לבכם: בעבודות קטנות של כמה שעות מחוץ למחוז ניקוסיה נגבים דמי נסיעה בנוסף למחיר העבודה. הצעות מחיר במסגרת חוזה תחזוקה הן חינם לחלוטין.",
+    "footerFees": "דמי ביקור להצעת מחיר ולאבחון מחוץ לניקוסיה, לכל ביקור, לעבודות עד €1,000: לרנקה €50 · לימסול €50 · איה נאפה €50 · פרוטראס €50 · פרלימני €50 · פאפוס €120. התשלום מראש; פרטי התשלום נשלחים בעת קביעת הביקור."
   },
   "ro": {
     "nav": "Site-urile INONDA",
@@ -141,6 +146,7 @@
     "contactTitle": "Programează o inspecție",
     "call": "Sună",
     "follow": "Urmărește INONDA LTD",
-    "visitFee": "Pentru lucrări estimate la cel mult 1.000 €, vizita la fața locului pentru ofertă este gratuită pe o rază de 10 km de la biroul nostru din Strovolos și costă 50 € dincolo de 10 km. În Limassol, Larnaca, Ayia Napa și Paphos, vizita pentru ofertă la lucrări de până la 1.000 € se taxează; pentru lucrări de peste 1.000 €, oferta este inclusă în lucrare. Rețineți: pentru lucrările mici de câteva ore în afara districtului Nicosia se percep costuri de deplasare în plus față de prețul lucrării. Ofertele în cadrul unui contract de mentenanță sunt complet gratuite."
+    "visitFee": "Pentru lucrări estimate la cel mult 1.000 €, vizita la fața locului pentru ofertă sau diagnosticare este gratuită pe o rază de 10 km de la biroul nostru din Strovolos și costă de la 50 € dincolo de 10 km; prețurile pe orașe sunt în partea de jos a paginii. Pentru lucrări de peste 1.000 €, oferta este inclusă în lucrare. Rețineți: pentru lucrările mici de câteva ore în afara districtului Nicosia se percep costuri de deplasare în plus față de prețul lucrării. Ofertele în cadrul unui contract de mentenanță sunt complet gratuite.",
+    "footerFees": "Tarife pentru vizita de ofertă și diagnosticare în afara Nicosiei, per vizită, pentru lucrări de până la 1.000 €: Larnaca 50 € · Limassol 50 € · Ayia Napa 50 € · Protaras 50 € · Paralimni 50 € · Paphos 120 €. Se plătesc în avans; trimitem datele de plată la programare."
   }
 }

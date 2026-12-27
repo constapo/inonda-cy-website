@@ -18,7 +18,7 @@ from inonda_seo import enhance_seo
 ROOT = Path(__file__).resolve().parents[1]
 COPY = json.loads(Path(__file__).with_name('network-copy.json').read_text(encoding='utf-8'))
 SOCIAL = json.loads(Path(__file__).with_name('social-links.json').read_text(encoding='utf-8'))
-VERSION = '20261225-notice1'
+VERSION = '20261227-fees1'
 HOSTS = {'site': 'https://www.inonda.site', 'org': 'https://www.inonda.org', 'homes': 'https://www.inonda.homes'}
 
 
@@ -212,7 +212,7 @@ def enhance_html(text, site, page=''):
     else:
         text = text.replace('</main>', block + '</main>', 1)
     social_links = ''.join(f'<a href="{html.escape(SOCIAL[key], quote=True)}" target="_blank" rel="noopener noreferrer"><img class="inonda-social-icon" src="{assets}{key}-brand.svg?v={VERSION}" alt="" width="28" height="28">{label} · INONDA LTD ↗</a>' for key, label in [('facebook', 'Facebook'), ('instagram', 'Instagram'), ('tiktok', 'TikTok'), ('youtube', 'YouTube')] if SOCIAL.get(key))
-    social = f'<!-- INONDA NETWORK SOCIAL START --><nav class="inonda-social-footer" aria-label="{html.escape(COPY[lang]["follow"])}" data-no-i18n><strong>{html.escape(COPY[lang]["follow"])}</strong>{social_links}</nav><!-- INONDA NETWORK SOCIAL END -->'
+    social = f'<!-- INONDA NETWORK SOCIAL START --><p class="inonda-footer-fees" data-no-i18n>{html.escape(COPY[lang]["footerFees"])}</p><nav class="inonda-social-footer" aria-label="{html.escape(COPY[lang]["follow"])}" data-no-i18n><strong>{html.escape(COPY[lang]["follow"])}</strong>{social_links}</nav><!-- INONDA NETWORK SOCIAL END -->'
     footer_end = text.rfind('</footer>')
     if footer_end >= 0:
         text = text[:footer_end] + social + text[footer_end:]
@@ -314,6 +314,7 @@ html[dir=rtl] .inonda-network-fee{border-left:0;border-right:3px solid #023e8a}
 .inonda-network-contact-buttons a:hover{background:#023e8a;color:#fff}
 .inonda-network-email{display:inline-block;margin-top:24px;color:#023e8a;text-decoration:underline;font:14px/1.6 Arial,sans-serif;overflow-wrap:anywhere}
 .inonda-social-footer{display:flex;align-items:center;flex-wrap:wrap;gap:16px 30px;padding:26px max(5.5%,22px) 220px;margin:0;border-top:1px solid #85a6ca60;color:inherit;font:13px/1.6 Arial,sans-serif}
+.inonda-footer-fees{box-sizing:border-box;width:100%;max-width:none;margin:0;padding:18px max(5.5%,22px);color:inherit;font:12px/1.7 Arial,sans-serif;letter-spacing:0;text-transform:none;text-align:start}
 .inonda-social-footer strong{font-weight:600;margin-inline-end:auto}
 .inonda-social-footer a{display:inline-flex;align-items:center;gap:9px;min-height:44px;color:inherit;text-decoration:none;border-bottom:1px solid #85a6ca}
 .inonda-social-icon{width:28px!important;height:28px!important;object-fit:contain;display:block;flex:none;background:#fff;border-radius:5px;padding:4px;filter:none!important;margin:0!important}
@@ -355,6 +356,7 @@ function update(){
   }
  }
 
+ document.querySelectorAll('.inonda-footer-fees').forEach(function(p){p.textContent=c.footerFees;});
  document.querySelectorAll('.inonda-social-footer').forEach(function(nav){nav.setAttribute('aria-label',c.follow);nav.querySelector('strong').textContent=c.follow;});
  bar.setAttribute('aria-label',c.nav);
  var roles={site:c.management,org:c.services,homes:c.estimator};
