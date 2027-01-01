@@ -10,7 +10,7 @@ import sys
 
 ROOT = Path(__file__).resolve().parents[1]
 SOURCE = Path(__file__).with_name('crystal')
-VERSION = '20270102-crystal-6'
+VERSION = '20270102-crystal-7'
 MARKER = r'<!-- INONDA CRYSTAL START -->.*?<!-- INONDA CRYSTAL END -->'
 GOOGLE = r'[ \t]*(?:<noscript>\s*)?<link\b[^>]*fonts\.googleapis\.com/css2[^>]*>(?:\s*</noscript>)?\n?'
 
@@ -22,6 +22,7 @@ def write_assets(site):
     for film, s in zip(films, ('', '-sm')):
         if film.exists():
             shutil.copyfile(film, folder / f'header-film{s}.mp4')
+            shutil.copyfile(film.with_suffix('.jpg'), folder / f'header-film{s}.jpg')
     for source in [SOURCE / 'inonda-crystal.css', SOURCE / 'inonda-film.js', *sorted((SOURCE / 'fonts').iterdir())]:
         shutil.copyfile(source, folder / source.relative_to(SOURCE))
 

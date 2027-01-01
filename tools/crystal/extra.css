@@ -31,18 +31,18 @@ B :is(.hero,.living-hero,.dark,.cta-band,.page-hero,.bp-head,.masthead) :is(.eye
 H .masthead>.hero-media :is(img,video){filter:saturate(1.1) brightness(1.06)!important}
 /* ---- interactive header film ---- */
 .inonda-film{position:absolute;inset:0;z-index:0;overflow:hidden;opacity:0;transition:opacity .9s;pointer-events:none}
-B.has-film .inonda-film{opacity:1}
-.inonda-film video{width:100%;height:100%;object-fit:cover;object-position:72% 50%;display:block}
-html[dir=rtl] .inonda-film video{transform:scaleX(-1)}
+B.has-film .inonda-film{opacity:1}.inonda-film :is(video,img){position:absolute;inset:0}.inonda-film video[hidden]{display:block!important;opacity:0}.inonda-film video::-webkit-media-controls,.inonda-film video::-webkit-media-controls-start-playback-button{display:none!important;-webkit-appearance:none}
+.inonda-film :is(video,img){width:100%;height:100%;object-fit:cover;object-position:72% 50%;display:block}
+html[dir=rtl] .inonda-film :is(video,img){transform:scaleX(-1)}
 .inonda-film::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,color-mix(in srgb,var(--night) 90%,transparent) 0,color-mix(in srgb,var(--night) 66%,transparent) 32%,transparent 62%),linear-gradient(0deg,color-mix(in srgb,var(--night) 74%,transparent),transparent 26%)}
 html[dir=rtl] .inonda-film::after{transform:scaleX(-1)}
-.inonda-film input{position:absolute;z-index:3;inset-inline-end:max(28px,calc((100vw - 1400px)/2 + 28px));bottom:64px;width:min(520px,40vw);height:52px;margin:0;padding:0;border:0;background:none!important;-webkit-appearance:none;appearance:none;pointer-events:auto;cursor:ew-resize;touch-action:pan-y}
-.inonda-film input::-webkit-slider-runnable-track{height:4px;border-radius:4px;background:linear-gradient(90deg,#fff var(--p,0%),rgba(255,255,255,.34) 0)}
-html[dir=rtl] .inonda-film input::-webkit-slider-runnable-track{background:linear-gradient(-90deg,#fff var(--p,0%),rgba(255,255,255,.34) 0)}
-.inonda-film input::-moz-range-track{height:4px;border-radius:4px;background:rgba(255,255,255,.34)}.inonda-film input::-moz-range-progress{height:4px;background:#fff}
-.inonda-film input::-webkit-slider-thumb{-webkit-appearance:none;width:64px;height:44px;margin-top:-20px;border:0;border-radius:13px;corner-shape:bevel;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 44' fill='none' stroke='white' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M25 15l-7 7 7 7M39 15l7 7-7 7'/%3E%3C/svg%3E") center/contain no-repeat,linear-gradient(135deg,rgba(255,255,255,.85) 0 9px,transparent 9.8px),linear-gradient(180deg,var(--gem),var(--gem2));box-shadow:0 14px 30px -10px #000}
-.inonda-film input::-moz-range-thumb{width:64px;height:44px;border:0;border-radius:13px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 44' fill='none' stroke='white' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M25 15l-7 7 7 7M39 15l7 7-7 7'/%3E%3C/svg%3E") center/contain no-repeat,linear-gradient(180deg,var(--gem),var(--gem2))}
-.inonda-film input:focus-visible{outline:3px solid #fff!important;outline-offset:4px!important}
+
+
+
+
+
+
+
 B.has-film :is(.living-hero,.hero,.masthead){cursor:ew-resize;touch-action:pan-y}B.has-film :is(.living-hero,.hero,.masthead) :is(a,button){cursor:pointer}B.has-film :is(.living-hero,.hero,.masthead) :is(p,h1){cursor:auto}
 O.has-film .living-house,O.has-film .living-hotspot,S.has-film .hero>picture,S.has-film .hero>video,H.has-film .hero-media,H.has-film .hero-inset img,B.has-film :is(.future-stage-head,.future-model,.future-stage-controls){display:none!important}
 S.has-film .hero::before,H.has-film .masthead::before{display:none!important}
@@ -51,13 +51,16 @@ B.has-film .future-stage{inset:auto max(28px,calc((100vw - 1400px)/2 + 28px)) 22
 html[dir=rtl] B.has-film .future-stage{inset:auto auto 22px max(28px,calc((100vw - 1400px)/2 + 28px))!important}
 B.has-film .future-stage-caption{font-size:0!important}B.has-film .future-stage-caption [data-future-label]{font-size:13px;color:#fff}B.has-film [data-future-state]{display:none}
 H.has-film .hero-inset{display:block!important}
-@media(min-width:761px){O.has-film .living-caption{left:auto!important;right:34%!important;bottom:26px!important;width:auto}O.has-film .inonda-film input{inset-inline-end:27%;width:min(460px,34vw)}}
+@media(min-width:761px){O.has-film .living-caption{left:auto!important;right:34%!important;bottom:26px!important;width:auto}}
 @media(max-width:760px){
 B.has-film .inonda-film{position:relative;inset:auto;order:2;width:100%;aspect-ratio:5/4;flex:none}B.has-film .inonda-film::after{background:linear-gradient(180deg,var(--night) 0,transparent 16%,transparent 66%,var(--night))!important}
-.inonda-film input{inset-inline:18px!important;width:calc(100% - 36px)!important;bottom:6px}
+
 H.has-film .masthead{display:flex!important;flex-direction:column}B.has-film :is(.living-hero-layout,.hero>.wrap,.hero-side){order:1}
 O.has-film .living-hero-layout{display:contents!important}O.has-film .living-hero-copy{order:1}O.has-film .living-selector{order:3}O.has-film .living-stage{position:static!important;min-height:0!important;height:auto!important;order:4}O.has-film .living-caption{position:static!important;text-align:center;padding:0 18px 18px}
 B.has-film .future-stage{order:3;width:auto!important;margin:0 18px 18px!important;inset:auto!important}}
 B.has-film .future-stage .future-stage-caption,S.has-film .hero .future-stage .future-stage-caption{font-size:0!important}B.has-film .future-stage .future-stage-caption [data-future-label]{font-size:13px!important}
-@media(min-width:761px){B:not([data-inonda-site=org]).has-film .inonda-film input{inset-inline-end:max(210px,calc((100vw - 1400px)/2 + 210px));width:min(460px,34vw)}B:not([data-inonda-site=org]).has-film .future-stage{inset-inline-end:max(210px,calc((100vw - 1400px)/2 + 210px))!important;inset-inline-start:auto!important;width:min(460px,34vw)!important}}
-H .inonda-film video{filter:brightness(1.22) saturate(1.05)}
+@media(min-width:761px){B:not([data-inonda-site=org]).has-film .future-stage{inset-inline-end:max(210px,calc((100vw - 1400px)/2 + 210px))!important;inset-inline-start:auto!important;width:min(460px,34vw)!important}}
+H .inonda-film :is(video,img){filter:brightness(1.22) saturate(1.05)}
+
+/* phones: one message at a time; the chat waits until the cookie message is answered */
+@media(max-width:760px){B:has(.cookie.show) :is(.inonda-chat-teaser,.inonda-chat-toggle){display:none!important}}
