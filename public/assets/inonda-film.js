@@ -21,7 +21,7 @@ function loop(t){raf=0;if(!live||!seen||document.hidden){last=0;return;}
 function wake(){if(!raf){last=0;raf=requestAnimationFrame(loop);}}
 function to(p){auto=false;target=Math.max(0,Math.min(1,p));if(calm)now=target;wake();}
 v.addEventListener('loadeddata',function(){if(live||!(v.duration>1))return;live=true;body.classList.add('has-film');bar.setAttribute('aria-label',note());if(calm){auto=false;target=now=1;}wake();});
-v.addEventListener('error',function(){host.remove();body.classList.remove('has-film');});
+v.addEventListener('error',function(){host.remove();});
 bar.addEventListener('input',function(){to(bar.value/1000);});
 /* drag anywhere on the picture; vertical scrolling on phones stays free */
 var drag=null,rtl=document.documentElement.dir==='rtl';

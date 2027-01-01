@@ -10,7 +10,7 @@ import sys
 
 ROOT = Path(__file__).resolve().parents[1]
 SOURCE = Path(__file__).with_name('crystal')
-VERSION = '20270102-crystal-4'
+VERSION = '20270102-crystal-5'
 MARKER = r'<!-- INONDA CRYSTAL START -->.*?<!-- INONDA CRYSTAL END -->'
 GOOGLE = r'[ \t]*(?:<noscript>\s*)?<link\b[^>]*fonts\.googleapis\.com/css2[^>]*>(?:\s*</noscript>)?\n?'
 
@@ -40,8 +40,10 @@ def enhance_crystal(text, site, remove=False):
                '<script type="speculationrules">{"prefetch":[{"where":{"href_matches":"/*"},"eagerness":"moderate"}]}</script>'
                '<!-- INONDA CRYSTAL END -->')
     text = text.replace('</head>', include + '</head>', 1)
-    if (SOURCE / f'{site}-film.mp4').exists() and re.search(r'class="(?:living-hero|hero|masthead)"', text):  # home pages only
-        text = text.replace('</body>', f'<!-- INONDA CRYSTAL START --><script src="{base}inonda-film.js?v={VERSION}"></script><!-- INONDA CRYSTAL END --></body>', 1)
+    if re.search(r'class="(?:living-hero|hero|masthead)"', text):  # home pages only: film header, never the old picture
+        text = re.sub(r'(<body\b[^>]*>)', r"\1<!-- INONDA CRYSTAL START --><script>document.body.classList.add('has-film')</script><!-- INONDA CRYSTAL END -->", text, count=1)
+        if (SOURCE / f'{site}-film.mp4').exists():
+            text = text.replace('</body>', f'<!-- INONDA CRYSTAL START --><script src="{base}inonda-film.js?v={VERSION}"></script><!-- INONDA CRYSTAL END --></body>', 1)
     return text
 
 
