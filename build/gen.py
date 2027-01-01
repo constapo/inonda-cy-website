@@ -16,6 +16,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.join(ROOT, 'tools'))
 from inonda_network import destinations as network_destinations, journey as network_journey, COPY as NETWORK_COPY, enhance_html, CSS as NETWORK_CSS, javascript as network_javascript, chat_javascript
 from inonda_living import living_hero, living_assets
+from inonda_crystal import enhance_crystal, write_assets as write_crystal_assets
 import a11y_copy as A11Y
 import carpentry_pages as CARPENTRY
 import aluminium_details as ALUMINIUM
@@ -814,11 +815,13 @@ def write(rel, text):
         text = enhance_html(text, 'org', rel)
         if '<header' in text:
             text = text.replace('</head>', living_assets(rel in [f'{lang}/index.html' for lang in LANGS]) + '</head>', 1)
+            text = enhance_crystal(text, 'org')
     p = os.path.join(PUB, rel)
     os.makedirs(os.path.dirname(p), exist_ok=True)
     with open(p, "w", encoding="utf-8") as f:
         f.write(text)
 
+write_crystal_assets("org")
 ALL = {}
 
 def main():
