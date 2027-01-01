@@ -34,6 +34,8 @@ document.addEventListener('click',function(e){var t=e.target.closest('[data-livi
  else if(k==='repairs')player.go(2.4,4.6);else player.go(k==='transformation'?0:8,0);});
 var copy=hero.querySelector('.living-stage');if(copy)copy.before(host);else hero.prepend(host);
 body.classList.add('has-film');
+/* phones: the Ask/WhatsApp/call row steps aside while one of the header's main buttons is under it */
+if(small){var under=new Set(),strip=new IntersectionObserver(function(x){x.forEach(function(e){if(e.isIntersecting)under.add(e.target);else under.delete(e.target);});body.classList.toggle('row-busy',under.size>0);},{rootMargin:-Math.max(0,innerHeight-64)+'px 0px 0px 0px'});hero.querySelectorAll('a,button').forEach(function(b){strip.observe(b);});}
 if(calm){end();return;}
 if(small)picturefilm();else player=canvasfilm();
 new IntersectionObserver(function(x){var on=x[0].isIntersecting;if(moving){if(on&&!seen){seen=true;roll();}}else{seen=on;if(on)player.play();else player.pause();}},{threshold:.35}).observe(host);

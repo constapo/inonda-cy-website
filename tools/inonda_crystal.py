@@ -10,7 +10,7 @@ import sys
 
 ROOT = Path(__file__).resolve().parents[1]
 SOURCE = Path(__file__).with_name('crystal')
-VERSION = '20270102-crystal-8'
+VERSION = '20270102-crystal-9'
 MARKER = r'<!-- INONDA CRYSTAL START -->.*?<!-- INONDA CRYSTAL END -->'
 GOOGLE = r'[ \t]*(?:<noscript>\s*)?<link\b[^>]*fonts\.googleapis\.com/css2[^>]*>(?:\s*</noscript>)?\n?'
 

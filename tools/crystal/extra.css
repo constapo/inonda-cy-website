@@ -65,3 +65,15 @@ H .inonda-film :is(canvas,img){filter:brightness(1.22) saturate(1.05)}
 /* phones: one message at a time; the chat waits until the cookie message is answered */
 @media(max-width:760px){B:has(.cookie.show) :is(.inonda-chat-teaser,.inonda-chat-toggle,.float-stack){display:none!important}}
 H #motion-toggle{display:none!important}
+/* chat window: readable title, all options visible, no zoom jump on iPhone when typing */
+html B .inonda-chat-head h2{color:#fff!important}
+html B .inonda-chat-panel input{font-size:16px!important;text-overflow:ellipsis}html B .inonda-chat-form{margin-bottom:6px}
+B :is(.inonda-chat-toggle,.inonda-chat-panel button){touch-action:manipulation}
+@media(max-width:760px){html B .inonda-chat-quick{max-height:200px!important}
+/* phones: Ask INONDA, WhatsApp and call stand in one low row */
+html B .float-stack{display:flex!important;flex-direction:row!important;bottom:10px!important}html B .float-stack .float-btn{width:50px!important;height:50px!important;min-height:0!important}
+html B .inonda-chat-toggle{flex-direction:row!important;gap:8px!important;align-items:center!important;width:auto!important;max-width:none!important;height:50px!important;min-height:0!important;padding:6px 14px 6px 8px!important;inset:auto 136px 10px auto!important;border-radius:14px!important;white-space:nowrap}
+html H .inonda-chat-toggle{right:16px!important}
+html[dir=rtl] B .inonda-chat-toggle{inset:auto auto 10px 136px!important}html[dir=rtl] H .inonda-chat-toggle{left:16px!important}}
+@media(max-width:760px){html B .inonda-chat-toggle .inonda-chat-toggle-label{width:auto!important;max-width:none!important;white-space:nowrap!important}
+B :is(.inonda-chat-toggle,.float-stack){transition:opacity .25s!important}B.row-busy :is(.inonda-chat-toggle,.float-stack){opacity:0!important;pointer-events:none!important}}

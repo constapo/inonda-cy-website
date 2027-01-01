@@ -343,6 +343,18 @@ body[data-inonda-site=homes] .inonda-film :is(canvas,img){filter:brightness(1.22
 /* phones: one message at a time; the chat waits until the cookie message is answered */
 @media(max-width:760px){body[data-inonda-site]:has(.cookie.show) :is(.inonda-chat-teaser,.inonda-chat-toggle,.float-stack){display:none!important}}
 body[data-inonda-site=homes] #motion-toggle{display:none!important}
+/* chat window: readable title, all options visible, no zoom jump on iPhone when typing */
+html body[data-inonda-site] .inonda-chat-head h2{color:#fff!important}
+html body[data-inonda-site] .inonda-chat-panel input{font-size:16px!important;text-overflow:ellipsis}html body[data-inonda-site] .inonda-chat-form{margin-bottom:6px}
+body[data-inonda-site] :is(.inonda-chat-toggle,.inonda-chat-panel button){touch-action:manipulation}
+@media(max-width:760px){html body[data-inonda-site] .inonda-chat-quick{max-height:200px!important}
+/* phones: Ask INONDA, WhatsApp and call stand in one low row */
+html body[data-inonda-site] .float-stack{display:flex!important;flex-direction:row!important;bottom:10px!important}html body[data-inonda-site] .float-stack .float-btn{width:50px!important;height:50px!important;min-height:0!important}
+html body[data-inonda-site] .inonda-chat-toggle{flex-direction:row!important;gap:8px!important;align-items:center!important;width:auto!important;max-width:none!important;height:50px!important;min-height:0!important;padding:6px 14px 6px 8px!important;inset:auto 136px 10px auto!important;border-radius:14px!important;white-space:nowrap}
+html body[data-inonda-site=homes] .inonda-chat-toggle{right:16px!important}
+html[dir=rtl] body[data-inonda-site] .inonda-chat-toggle{inset:auto auto 10px 136px!important}html[dir=rtl] body[data-inonda-site=homes] .inonda-chat-toggle{left:16px!important}}
+@media(max-width:760px){html body[data-inonda-site] .inonda-chat-toggle .inonda-chat-toggle-label{width:auto!important;max-width:none!important;white-space:nowrap!important}
+body[data-inonda-site] :is(.inonda-chat-toggle,.float-stack){transition:opacity .25s!important}body[data-inonda-site].row-busy :is(.inonda-chat-toggle,.float-stack){opacity:0!important;pointer-events:none!important}}
 /* ---- tablets ---- */
 @media(min-width:1201px){body[data-inonda-site=org] .living-stage{inset-inline:28% 8%!important}}
 @media(min-width:761px) and (max-width:1200px){body[data-inonda-site=org] .living-hero-layout{align-items:center!important}body[data-inonda-site=org] .living-hero-copy{width:42%}body[data-inonda-site=org] .living-selector{width:212px!important;margin:0!important}body[data-inonda-site=org] .living-stage{inset:0!important;inset-inline:26% 14%!important}}
