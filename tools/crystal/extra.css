@@ -31,9 +31,9 @@ B :is(.hero,.living-hero,.dark,.cta-band,.page-hero,.bp-head,.masthead) :is(.eye
 H .masthead>.hero-media :is(img,video){filter:saturate(1.1) brightness(1.06)!important}
 /* ---- interactive header film ---- */
 .inonda-film{position:absolute;inset:0;z-index:0;overflow:hidden;opacity:0;transition:opacity .9s;pointer-events:none}
-B.has-film .inonda-film{opacity:1}.inonda-film :is(video,img){position:absolute;inset:0}.inonda-film video[hidden]{display:block!important;opacity:0}.inonda-film video::-webkit-media-controls,.inonda-film video::-webkit-media-controls-start-playback-button{display:none!important;-webkit-appearance:none}
-.inonda-film :is(video,img){width:100%;height:100%;object-fit:cover;object-position:72% 50%;display:block}
-html[dir=rtl] .inonda-film :is(video,img){transform:scaleX(-1)}
+B.has-film .inonda-film{opacity:1}.inonda-film :is(canvas,img){position:absolute;inset:0}.inonda-film canvas[hidden]{display:none}
+.inonda-film :is(canvas,img){width:100%;height:100%;object-fit:cover;object-position:72% 50%;display:block}
+html[dir=rtl] .inonda-film :is(canvas,img){transform:scaleX(-1)}
 .inonda-film::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,color-mix(in srgb,var(--night) 90%,transparent) 0,color-mix(in srgb,var(--night) 66%,transparent) 32%,transparent 62%),linear-gradient(0deg,color-mix(in srgb,var(--night) 74%,transparent),transparent 26%)}
 html[dir=rtl] .inonda-film::after{transform:scaleX(-1)}
 
@@ -60,7 +60,8 @@ O.has-film .living-hero-layout{display:contents!important}O.has-film .living-her
 B.has-film .future-stage{order:3;width:auto!important;margin:0 18px 18px!important;inset:auto!important}}
 B.has-film .future-stage .future-stage-caption,S.has-film .hero .future-stage .future-stage-caption{font-size:0!important}B.has-film .future-stage .future-stage-caption [data-future-label]{font-size:13px!important}
 @media(min-width:761px){B:not([data-inonda-site=org]).has-film .future-stage{inset-inline-end:max(210px,calc((100vw - 1400px)/2 + 210px))!important;inset-inline-start:auto!important;width:min(460px,34vw)!important}}
-H .inonda-film :is(video,img){filter:brightness(1.22) saturate(1.05)}
+H .inonda-film :is(canvas,img){filter:brightness(1.22) saturate(1.05)}
 
 /* phones: one message at a time; the chat waits until the cookie message is answered */
-@media(max-width:760px){B:has(.cookie.show) :is(.inonda-chat-teaser,.inonda-chat-toggle){display:none!important}}
+@media(max-width:760px){B:has(.cookie.show) :is(.inonda-chat-teaser,.inonda-chat-toggle,.float-stack){display:none!important}}
+H #motion-toggle{display:none!important}
