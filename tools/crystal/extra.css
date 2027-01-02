@@ -84,3 +84,11 @@ B :is(.inonda-chat-toggle,.float-stack){transition:opacity .25s!important}B.row-
 .card.svc{overflow:hidden}.card.svc .svc-pic{margin:-28px -28px 20px;aspect-ratio:16/10;overflow:hidden;background:var(--line)}.card.svc .svc-pic img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .5s}.card.svc:hover .svc-pic img{transform:scale(1.04)}.pic-note{margin:18px 0 0;font-size:.85rem;opacity:.75}
 .card.svc .svc-pic img[src*="/roof-"]{object-position:50% 0}
 @media(max-width:760px){html body[data-inonda-site=org] .grid.g3>a.card.svc:not(.guide){display:grid!important;grid-template-columns:92px 1fr!important;column-gap:16px}html body[data-inonda-site=org] .grid.g3>a.card.svc:not(.guide)>.svc-pic{grid-column:1;grid-row:1/5;align-self:start;width:92px;height:92px;aspect-ratio:auto;margin:0;border-radius:14px}}
+
+/* footer film: real jobs, before and after */
+B footer .inonda-works{box-sizing:border-box;width:100%;max-width:1104px;margin:0 auto clamp(40px,5vw,72px)!important;padding:0 28px!important}
+B footer .inonda-works p{margin:0 0 18px!important;padding:0!important;max-width:none!important;color:#fff!important;font:300 clamp(28px,3.2vw,42px)/1.15 var(--display)!important;text-align:start}
+B footer .inonda-works div{position:relative;aspect-ratio:1048/448;border-radius:18px;overflow:hidden;background:#0a1626}
+B footer .inonda-works :is(img,canvas){position:absolute;inset:0;display:block;width:100%!important;height:100%!important;max-width:none!important;margin:0!important}
+B footer .inonda-works canvas[hidden]{display:none}
+@media(max-width:760px){B footer .inonda-works{max-width:520px;padding:0 18px!important}B footer .inonda-works div{aspect-ratio:600/934}}

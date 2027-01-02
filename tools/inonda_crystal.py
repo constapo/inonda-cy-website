@@ -10,7 +10,7 @@ import sys
 
 ROOT = Path(__file__).resolve().parents[1]
 SOURCE = Path(__file__).with_name('crystal')
-VERSION = '20270102-crystal-12'
+VERSION = '20270102-crystal-13'
 MARKER = r'<!-- INONDA CRYSTAL START -->.*?<!-- INONDA CRYSTAL END -->'
 GOOGLE = r'[ \t]*(?:<noscript>\s*)?<link\b[^>]*fonts\.googleapis\.com/css2[^>]*>(?:\s*</noscript>)?\n?'
 
@@ -21,7 +21,8 @@ def write_assets(site):
     for part in ('.bin', '-wide.bin', '-start.jpg', '-start-wide.jpg', '.webp', '-sm.jpg'):
         if (SOURCE / f'{site}-film{part}').exists():
             shutil.copyfile(SOURCE / f'{site}-film{part}', folder / f'header-film{part}')
-    for source in [SOURCE / 'inonda-crystal.css', SOURCE / 'inonda-film.js', *sorted((SOURCE / 'fonts').iterdir())]:
+    for source in [SOURCE / 'inonda-crystal.css', SOURCE / 'inonda-film.js', SOURCE / 'inonda-works.js',
+                   *sorted(SOURCE.glob('footer-works*')), *sorted((SOURCE / 'fonts').iterdir())]:
         shutil.copyfile(source, folder / source.relative_to(SOURCE))
 
 
@@ -43,7 +44,8 @@ def enhance_crystal(text, site, remove=False):
         text = re.sub(r'(<body\b[^>]*>)', r"\1<!-- INONDA CRYSTAL START --><script>document.body.classList.add('has-film')</script><!-- INONDA CRYSTAL END -->", text, count=1)
         if (SOURCE / f'{site}-film.bin').exists():
             text = text.replace('</body>', f'<!-- INONDA CRYSTAL START --><script src="{base}inonda-film.js?v={VERSION}"></script><!-- INONDA CRYSTAL END --></body>', 1)
-    return text
+    # every page: the film of real jobs at the top of the footer
+    return text.replace('</body>', f'<!-- INONDA CRYSTAL START --><script src="{base}inonda-works.js?v={VERSION}" defer></script><!-- INONDA CRYSTAL END --></body>', 1)
 
 
 def update_site(site, remove=False):
