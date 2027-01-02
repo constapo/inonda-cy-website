@@ -10,7 +10,7 @@ import sys
 
 ROOT = Path(__file__).resolve().parents[1]
 SOURCE = Path(__file__).with_name('crystal')
-VERSION = '20270102-crystal-9'
+VERSION = '20270102-crystal-10'
 MARKER = r'<!-- INONDA CRYSTAL START -->.*?<!-- INONDA CRYSTAL END -->'
 GOOGLE = r'[ \t]*(?:<noscript>\s*)?<link\b[^>]*fonts\.googleapis\.com/css2[^>]*>(?:\s*</noscript>)?\n?'
 
@@ -18,7 +18,7 @@ GOOGLE = r'[ \t]*(?:<noscript>\s*)?<link\b[^>]*fonts\.googleapis\.com/css2[^>]*>
 def write_assets(site):
     folder = ROOT / ('dist' if site == 'homes' else 'public/assets')
     (folder / 'fonts').mkdir(parents=True, exist_ok=True)
-    for part in ('.mp4', '.jpg', '.webp', '-start.jpg', '-sm.jpg'):
+    for part in ('.bin', '-wide.bin', '-start.jpg', '-start-wide.jpg'):
         if (SOURCE / f'{site}-film{part}').exists():
             shutil.copyfile(SOURCE / f'{site}-film{part}', folder / f'header-film{part}')
     for source in [SOURCE / 'inonda-crystal.css', SOURCE / 'inonda-film.js', *sorted((SOURCE / 'fonts').iterdir())]:
@@ -41,7 +41,7 @@ def enhance_crystal(text, site, remove=False):
     text = text.replace('</head>', include + '</head>', 1)
     if re.search(r'class="(?:living-hero|hero|masthead)"', text):  # home pages only: film header, never the old picture
         text = re.sub(r'(<body\b[^>]*>)', r"\1<!-- INONDA CRYSTAL START --><script>document.body.classList.add('has-film')</script><!-- INONDA CRYSTAL END -->", text, count=1)
-        if (SOURCE / f'{site}-film.mp4').exists():
+        if (SOURCE / f'{site}-film.bin').exists():
             text = text.replace('</body>', f'<!-- INONDA CRYSTAL START --><script src="{base}inonda-film.js?v={VERSION}"></script><!-- INONDA CRYSTAL END --></body>', 1)
     return text
 
