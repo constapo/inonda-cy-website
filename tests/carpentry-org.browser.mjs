@@ -42,7 +42,7 @@ try{
   const page=await openPage(lang,slug,size);
   assert.ok(await page.locator('details').count()>=4,lang+slug+' FAQ');
   assert.ok(await page.locator('.inonda-wood-list li').count()>=5,lang+slug+' work scope');
-  assert.ok((await page.locator('a[href*="wa.me/35794091616?text="]').count())>0,lang+slug+' quote action');
+  assert.ok((await page.locator('a[data-wa^="35794091616?text="]').count())>0,lang+slug+' quote action');
   assert.equal(await page.locator('form#quote input[name="Carpentry category"]').inputValue(),
       (await page.locator('main h1').innerText()).trim(),lang+slug+' localized category field');
   assert.ok((await page.locator('a[href*="inonda.homes/?lang='+lang+'"]').count())>0,lang+slug+' estimator action');

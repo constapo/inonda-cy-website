@@ -38,7 +38,7 @@ for lang in C.LANGUAGES:
         assert '<h1>' in content and '<h2>' in content,expected
         assert '/assets/carpentry.css?' in content,expected
         assert 'https://www.inonda.homes/?lang='+lang+'#bp-carpentry-section' in content,expected
-        assert 'wa.me/35794091616?text=' in content,expected
+        assert 'data-wa="35794091616?text=' in content,expected
         # The existing form must label the requested Carpentry service without sending anything.
         assert 'name="Carpentry category"' in content,expected
         assert '#quote' in content,expected

@@ -25,6 +25,10 @@ jobs:
           python3 build/check_carpentry.py
           python3 build/check_aluminium.py
       - run: touch public/.nojekyll
+      - name: Minify scripts and styles
+        continue-on-error: true
+        run: |
+          npx -y esbuild@0.25.0 public/assets/*.js public/assets/*.css --minify --charset=utf8 --allow-overwrite --outdir=public/assets --log-level=warning
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:

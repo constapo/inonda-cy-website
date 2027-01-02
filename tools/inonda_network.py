@@ -18,7 +18,7 @@ from inonda_seo import enhance_seo
 ROOT = Path(__file__).resolve().parents[1]
 COPY = json.loads(Path(__file__).with_name('network-copy.json').read_text(encoding='utf-8'))
 SOCIAL = json.loads(Path(__file__).with_name('social-links.json').read_text(encoding='utf-8'))
-VERSION = '20261227-fees2'
+VERSION = '20270102-audit1'
 HOSTS = {'site': 'https://www.inonda.site', 'org': 'https://www.inonda.org', 'homes': 'https://www.inonda.homes'}
 
 
@@ -176,7 +176,23 @@ def protect_names(text, lang='en'):
     return ''.join(parts)
 
 
+def plain_contact_links(text):
+    # wa.me answers crawlers with HTTP 429, so link checkers report it as broken.
+    # The static link calls the same person; inonda-network.js switches it to
+    # WhatsApp before a visitor's tap or click.
+    return re.sub(r'href="https://wa\.me/(\d+)([^"]*)"', r'href="tel:+\1" data-wa="\1\2"', text)
+
+
+def whatsapp_links(text):
+    return re.sub(r'href="tel:\+\d+" data-wa="([^"]*)"', r'href="https://wa.me/\1"', text)
+
+
 def enhance_html(text, site, page=''):
+    text = whatsapp_links(text)
+    return plain_contact_links(_enhance_html(text, site, page))
+
+
+def _enhance_html(text, site, page=''):
     text = enhance_seo(text, site, page)
     if '<main' not in text or '<header' not in text or 'http-equiv="refresh"' in text:
         return text
@@ -375,6 +391,9 @@ function update(){
  // Existing menu/footer links must follow the chosen language too; leave media URLs untouched.
  if(site==='homes')document.querySelectorAll('a[href]').forEach(function(a){if(a.hasAttribute('data-golang')||a.hasAttribute('hreflang')||!/^https:\\/\\/www\\.inonda\\.(site|org)\\/(el|en|ru|uk|he|ro)\\//.test(a.href))return;var u=new URL(a.href);u.pathname=u.pathname.replace(/^\\/(el|en|ru|uk|he|ro)\\//,'/'+lang+'/');a.href=u.href;});
 }
+// WhatsApp links are plain phone links in the HTML; switch them as soon as a visitor touches or focuses one.
+function whatsapp(e){var a=e.target.closest&&e.target.closest('a[data-wa][href^="tel:"]');if(a)a.href='https://wa.me/'+a.getAttribute('data-wa');}
+['pointerover','pointerdown','touchstart','focusin','click'].forEach(function(n){document.addEventListener(n,whatsapp,{capture:true,passive:true});});
 // Team names: Greek and Russian forms only on those languages; Latin elsewhere.
 var NAMES=NAMES_DATA;function teamNames(){var m=NAMES[document.documentElement.lang]||{};document.querySelectorAll('.inonda-name').forEach(function(s){var k=s.getAttribute('data-name');if(!k)return;s.textContent=m[k]||k;});}
 document.addEventListener('inonda:language',teamNames);if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',teamNames);else teamNames();

@@ -186,7 +186,34 @@ def ver(name):
 
 NOINDEX = {"contract-repairs", "emergency-repairs"}  # contract-only services: kept for customers, not offered to search
 
+# Audits and Google cut titles over 70 characters and descriptions over about 160.
+SHORT_TITLES = {('el', 'guides/bathroom-renovation-cyprus'): 'Ανακαίνιση Μπάνιου στην Κύπρο: Βήματα, Χρόνος και Κόστος', ('el', 'about'): 'Inonda LTD: Συντήρηση, Επισκευές & Ανακαινίσεις στην Κύπρο', ('ro', 'about'): 'Inonda LTD: întreținere, reparații și renovări în Cipru', ('ro', 'areas/ayia-napa-protaras'): 'Reparații case de vacanță în Ayia Napa, Protaras, Paralimni', ('ru', 'decorative-panels'): 'Декоративные стеновые панели на Кипре: ПВХ, ДПК и акустические', ('ro', 'guides/preparing-a-rental-property-in-cyprus'): 'Proprietate de închiriat în Cipru: listă pentru proprietari | Inonda', ('ro', 'guides/roof-waterproofing-before-winter'): 'Hidroizolarea acoperișului înainte de iarnă în Cipru | Inonda LTD'}
+
+def fit_title(title, lang, page):
+    title = SHORT_TITLES.get((lang, page.strip("/")), title)
+    if page.strip("/") == "accessibility":
+        return title + " | Inonda LTD"
+    if len(title) > 70:
+        title = re.sub(r" \| Inonda LTD$", "", title, flags=re.I)
+    if len(title) > 70:
+        title = title.rsplit(" | ", 1)[0]
+    return title
+
+SHORT_DESCS = {('el', 'service-areas'): 'Η Inonda LTD καλύπτει όλη την επαρχία Λευκωσίας, τη Λάρνακα, τη Λεμεσό και την περιοχή Αμμοχώστου για συντήρηση, επισκευές και ανακαινίσεις.', ('en', 'service-areas'): 'Inonda LTD covers all of Nicosia district plus Larnaca, Limassol and the Famagusta area for maintenance, repairs and renovation.', ('ru', 'service-areas'): 'Inonda LTD работает во всём районе Никосии, а также в Ларнаке, Лимассоле и районе Фамагусты: обслуживание, ремонт и отделка.', ('uk', 'service-areas'): 'Inonda LTD працює в усьому районі Нікосії, а також у Ларнаці, Лімасолі та районі Фамагусти: обслуговування, ремонт і оздоблення.', ('ro', 'service-areas'): 'Inonda LTD acoperă tot districtul Nicosia, plus Larnaca, Limassol și zona Famagusta pentru întreținere, reparații și renovări.', ('el', 'contact'): 'Επικοινωνήστε με την Inonda LTD στη Λευκωσία: +357 94 091 616, WhatsApp ή inonda2026@outlook.com για συντήρηση, επισκευή ή ανακαίνιση.', ('el', 'faq'): 'Απαντήσεις για προσφορές, τιμές, χρόνους, εγγύηση, άδειες, πληρωμές και περιοχές για συντήρηση, επισκευές και ανακαινίσεις στην Κύπρο.', ('en', 'faq'): 'Answers about quotes, prices, schedules, warranty, licences, payments and service areas for maintenance, repairs and renovation in Cyprus.', ('el', 'areas/ayia-napa-protaras'): 'Συντήρηση πριν τη σεζόν, σέρβις κλιματιστικών, επισκευές και ανακαινίσεις για βίλες και εξοχικά σε Αγία Νάπα, Πρωταρά και Παραλίμνι.', ('ro', 'areas/ayia-napa-protaras'): 'Pregătire înainte de sezon, revizii aer condiționat, reparații și renovări pentru vile și case de vacanță în Ayia Napa, Protaras și Paralimni.', ('ro', 'about'): 'Inonda LTD, companie înregistrată în Cipru (HE 490415), cu sediul în Strovolos, Nicosia: întreținere, reparații și renovări.'}
+
+def fit_desc(desc, lang, page):
+    desc = SHORT_DESCS.get((lang, page.strip("/")), desc)
+    if len(desc) <= 160:
+        return desc
+    cut = desc[:160]
+    for mark in (". ", ", "):
+        end = cut.rfind(mark)
+        if end >= 90:
+            return cut[:end] + "."
+    return desc
+
 def head(T, page, title, desc, ld_extra=None, up="../", langs=None):
+    title, desc = fit_title(title, T["lang"], page), fit_desc(desc, T["lang"], page)
     lang = T["lang"]; langs = langs or LANGS
     alts = "".join(f'<link rel="alternate" hreflang="{l}" href="{url(l, page)}">' for l in langs)
     alts += f'<link rel="alternate" hreflang="x-default" href="{url("en" if "en" in langs else langs[0], page)}">'
@@ -748,6 +775,8 @@ def page_guide(T, slug):
     return "".join(out)
 
 # ---------------------------------------------------------------- root files
+ROOT_INTRO = '<section class="intro"><div lang="en"><p>Inonda LTD is a contractor for maintenance, repairs and home renovation in Nicosia and across Cyprus. We work in homes, rental apartments, offices and shops.</p><p>Our services include plumbing, electrical work, air conditioning, roof waterproofing, painting, flooring and tiling, doors and windows, carpentry, and kitchen, bathroom and full home renovation. Plumbing and electrical work is done by licensed professionals.</p><p>The process is simple: call us, we inspect the work, then you receive a written offer. Call Irina on +357 94 091 616 or Constantin on +357 94 091 613, or write to inonda2026@outlook.com.</p><p>Do you own a property you cannot look after yourself? See <a href="https://www.inonda.site/en/">property management in Cyprus</a>. Planning a budget? Use the <a href="https://www.inonda.homes/en/">property service estimator</a>. Choose your language above to continue.</p></div><div lang="el"><p>Η Inonda LTD αναλαμβάνει συντήρηση, επισκευές και ανακαινίσεις στη Λευκωσία και σε όλη την Κύπρο, σε κατοικίες, ενοικιαζόμενα διαμερίσματα, γραφεία και καταστήματα.</p><p>Υδραυλικά, ηλεκτρολογικά, κλιματισμός, μονώσεις, βαψίματα, δάπεδα, κουφώματα, κουζίνες και μπάνια. Πρώτα μας καλείτε, μετά επιθεωρούμε τον χώρο και στη συνέχεια λαμβάνετε γραπτή προσφορά.</p><p>Δείτε επίσης τη <a href="https://www.inonda.site/el/">διαχείριση ακινήτων στην Κύπρο</a> και τον <a href="https://www.inonda.homes/">υπολογιστή κόστους υπηρεσιών</a>.</p></div></section>'
+
 def root_index():
     items = "".join(f'<li><a href="{l}/" hreflang="{l}" lang="{l}"><b>{ALL[l]["label"]}</b> {ALL[l]["name"]}<small>{e(ALL[l]["ui"]["tagline_short"])}</small></a></li>' for l in LANGS)
     alts = "".join(f'<link rel="alternate" hreflang="{l}" href="{url(l, "")}">' for l in LANGS) + f'<link rel="alternate" hreflang="x-default" href="{BASE}/">'
@@ -765,8 +794,8 @@ def root_index():
 function d(){{var l=navigator.languages&&navigator.languages.length?navigator.languages:[navigator.language||"en"];for(var i=0;i<l.length;i++){{var c=String(l[i]).toLowerCase().split("-")[0];if(c==="ua")c="uk";if(c==="gr")c="el";if(c==="iw")c="he";if(L.indexOf(c)>-1)return c;}}return "en";}}
 location.replace((s&&L.indexOf(s)>-1?s:d())+"/"+(location.protocol==="file:"?"index.html":""));}})();</script>
 <script type="application/ld+json">{ld}</script>
-<style>*{{box-sizing:border-box}}body{{font-family:system-ui,sans-serif;margin:0;min-height:100vh;display:flex;align-items:center;justify-content:center;background:#0B1530;color:#fff;padding:24px 16px;text-align:center}}main{{max-width:520px;width:100%}}img{{margin:0 auto 12px;background:#fff;border-radius:12px;padding:4px}}h1{{font-size:clamp(22px,6vw,32px);margin:0 0 20px}}ul{{list-style:none;padding:0;margin:0;display:grid;gap:10px}}a{{display:flex;gap:10px;align-items:center;padding:14px 18px;border:1px solid rgba(255,255,255,.22);border-radius:14px;color:#fff;text-decoration:none}}a:hover{{border-color:#F4A321}}b{{font-family:monospace;color:#F4A321}}small{{margin-inline-start:auto;color:#9FADC9}}</style>
-</head><body><main><img src="assets/logo-68.png" alt="Inonda LTD logo" width="68" height="53"><h1>Inonda LTD — Maintenance, Repairs &amp; Home Transformation in Cyprus</h1><ul>{items}</ul></main></body></html>
+<style>*{{box-sizing:border-box}}body{{font-family:system-ui,sans-serif;margin:0;min-height:100vh;display:flex;align-items:center;justify-content:center;background:#0B1530;color:#fff;padding:24px 16px;text-align:center}}main{{max-width:520px;width:100%}}img{{margin:0 auto 12px;background:#fff;border-radius:12px;padding:4px}}h1{{font-size:clamp(22px,6vw,32px);margin:0 0 20px}}ul{{list-style:none;padding:0;margin:0;display:grid;gap:10px}}a{{display:flex;gap:10px;align-items:center;padding:14px 18px;border:1px solid rgba(255,255,255,.22);border-radius:14px;color:#fff;text-decoration:none}}a:hover{{border-color:#F4A321}}b{{font-family:monospace;color:#F4A321}}small{{margin-inline-start:auto;color:#9FADC9}}.intro{{margin-top:28px;text-align:start;font-size:15px}}.intro p{{color:#C9D2E4;line-height:1.6;margin:0 0 14px}}.intro [lang=el]{{margin-top:24px}}.intro a{{display:inline;padding:0;border:0;color:#8FDCE6;text-decoration:underline}}</style>
+</head><body><main><img src="assets/logo-68.png" alt="Inonda LTD logo" width="68" height="53"><h1>Inonda LTD — Maintenance, Repairs &amp; Home Transformation in Cyprus</h1><ul>{items}</ul>{ROOT_INTRO}</main></body></html>
 '''
 
 def page_404():
