@@ -357,6 +357,11 @@ html[dir=rtl] body[data-inonda-site] .inonda-chat-toggle{inset:auto auto 10px 13
 body[data-inonda-site] :is(.inonda-chat-toggle,.float-stack){transition:opacity .25s!important}body[data-inonda-site].row-busy :is(.inonda-chat-toggle,.float-stack){opacity:0!important;pointer-events:none!important}}
 /* phones: the film comes first, right under the menu */
 @media(max-width:760px){html body[data-inonda-site].has-film .inonda-film{aspect-ratio:3/2}html body[data-inonda-site].has-film .inonda-film::after{background:linear-gradient(180deg,transparent 62%,var(--night))!important}}
+
+/* inonda.org service cards: a small picture of that service */
+.card.svc{overflow:hidden}.card.svc .svc-pic{margin:-28px -28px 20px;aspect-ratio:16/10;overflow:hidden;background:var(--line)}.card.svc .svc-pic img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .5s}.card.svc:hover .svc-pic img{transform:scale(1.04)}.pic-note{margin:18px 0 0;font-size:.85rem;opacity:.75}
+.card.svc .svc-pic img[src*="/roof-"]{object-position:50% 0}
+@media(max-width:760px){html body[data-inonda-site=org] .grid.g3>a.card.svc:not(.guide){display:grid!important;grid-template-columns:92px 1fr!important;column-gap:16px}html body[data-inonda-site=org] .grid.g3>a.card.svc:not(.guide)>.svc-pic{grid-column:1;grid-row:1/5;align-self:start;width:92px;height:92px;aspect-ratio:auto;margin:0;border-radius:14px}}
 /* ---- tablets ---- */
 @media(min-width:1201px){body[data-inonda-site=org] .living-stage{inset-inline:28% 8%!important}}
 @media(min-width:761px) and (max-width:1200px){body[data-inonda-site=org] .living-hero-layout{align-items:center!important}body[data-inonda-site=org] .living-hero-copy{width:42%}body[data-inonda-site=org] .living-selector{width:212px!important;margin:0!important}body[data-inonda-site=org] .living-stage{inset:0!important;inset-inline:26% 14%!important}}

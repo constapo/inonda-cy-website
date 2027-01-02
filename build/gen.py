@@ -39,18 +39,18 @@ GSC_TOKEN = "ADV3fYCmHBO56b8IEcEpqdFcPNTT8Wj4_rADsPaRq3M"  # Google Search Conso
 GROUPS = ["maintenance", "repairs", "transformation"]
 # slug, group, icon, image key
 SERVICES = [
-    ("maintenance-plans", "maintenance", "calendar", None),
+    ("maintenance-plans", "maintenance", "calendar", "maintenance"),
     ("air-conditioning-services", "maintenance", "snow", "ac"),
-    ("roof-waterproofing-damp", "maintenance", "roof", None),
+    ("roof-waterproofing-damp", "maintenance", "roof", "roof"),
     ("plumbing-services", "repairs", "drop", "plumbing"),
     ("electrical-services", "repairs", "bolt", "electrical"),
-    ("contract-repairs", "repairs", "hammer", None),
-    ("emergency-repairs", "repairs", "siren", None),
+    ("contract-repairs", "repairs", "hammer", "handyman"),
+    ("emergency-repairs", "repairs", "siren", "emergency"),
     ("kitchen-renovation", "transformation", "kitchen", "kitchen"),
     ("bathroom-renovation", "transformation", "bath", "bathroom"),
     ("home-renovation", "transformation", "home", "renovation"),
     ("painting-plastering-gypsum", "transformation", "roller", "painting"),
-    ("flooring-tiling", "transformation", "tiles", None),
+    ("flooring-tiling", "transformation", "tiles", "tiling"),
     ("doors-windows-carpentry", "transformation", "door", "carpentry"),
     ("outdoor-works", "transformation", "sun", "outdoor"),
     ("aluminium-works", "transformation", "door", "aluminium"),
@@ -58,8 +58,12 @@ SERVICES = [
     ("decorative-panels", "transformation", "roller", "decor"),
 ]
 SVC = {s[0]: s for s in SERVICES}
-# Image key None: no company photo shows this exact service yet, so the drawn icon is used.
-# Owner rule (12 November 2026): a photo must show the service named beside it, or none at all.
+# Owner rule (2 January 2027): every service has a picture that shows exactly that service, in a
+# Mediterranean/Cyprus setting and with no faces. They are illustrations, not completed jobs (PIC_NOTE).
+IMG_V = "?v=20270102-pics"
+PIC_NOTE = {"en": "Pictures illustrate the type of work.", "el": "Οι εικόνες δείχνουν ενδεικτικά το είδος των εργασιών.",
+            "ru": "Изображения показывают вид работ.", "uk": "Зображення ілюструють вид робіт.",
+            "he": "התמונות ממחישות את סוג העבודה.", "ro": "Imaginile ilustrează tipul lucrărilor."}
 PAGES = ["", "services", "how-we-work", "service-areas", "about", "faq", "contact", "privacy-policy", "terms-of-service", "accessibility", "carpentry"]
 
 # ---------------------------------------------------------------- icons (24px stroke)
@@ -120,7 +124,7 @@ def prepare_images():
         if os.path.exists(dst) and os.path.getmtime(dst) >= os.path.getmtime(src):
             continue
         im = Image.open(src).convert("RGB")
-        for w, suffix in ((1800, ""), (900, "-sm")):
+        for w, suffix in ((1800, ""), (900, "-sm"), (480, "-xs")):
             r = im.copy()
             if r.width > w:
                 r = r.resize((w, round(r.height * w / r.width)), Image.LANCZOS)
@@ -141,7 +145,7 @@ def has_video(name="hero.mp4"):
 def picture(key, alt, up, eager=False, icon="home"):
     if has_img(key):
         load = 'fetchpriority="high"' if eager else 'loading="lazy"'
-        return (f'<img src="{up}assets/img/{key}.webp" srcset="{up}assets/img/{key}-sm.webp 900w, {up}assets/img/{key}.webp 1800w" '
+        return (f'<img src="{up}assets/img/{key}.webp{IMG_V}" srcset="{up}assets/img/{key}-sm.webp{IMG_V} 900w, {up}assets/img/{key}.webp{IMG_V} 1800w" '
                 f'sizes="(max-width: 960px) 100vw, 50vw" alt="{e(alt)}" width="1800" height="1350" decoding="async" {load}>')
     return f'<div class="art">{ic(icon)}</div>'
 
@@ -359,7 +363,7 @@ def promises(T):
 def svc_card(T, slug, up, tag=True):
     s = SVC[slug]; d = T["svc"][slug]
     t = f'<span class="tag">{e(T["groups"][s[1]]["name"])}</span>' if tag else ""
-    return f'<a class="card rv" href="{up}{slug}/"><div class="ic">{ic(s[2])}</div>{t}<h3>{e(d["name"])}</h3><p>{e(d["short"])}</p><span class="more">{e(T["ui"]["more"])} {ic("arrow")}</span></a>'
+    return f'<a class="card svc rv" href="{up}{slug}/"><div class="svc-pic"><img src="/assets/img/{s[3]}-xs.webp{IMG_V}" alt="" width="480" height="360" loading="lazy" decoding="async"></div>{t}<h3>{e(d["name"])}</h3><p>{e(d["short"])}</p><span class="more">{e(T["ui"]["more"])} {ic("arrow")}</span></a>'
 
 def faq_block(items):
     return '<div class="faq">' + "".join(f'<details class="rv"><summary>{e(q)}</summary><p>{e(a)}</p></details>' for q, a in items) + "</div>"
@@ -438,13 +442,13 @@ def page_home(T):
     for i, g in enumerate(GROUPS):
         G = T["groups"][g]
         key = {"maintenance": "ac", "repairs": "plumbing", "transformation": "kitchen"}[g]
-        bg = f'<div class="ph" style="background-image:url(../assets/img/{key}.webp)"></div>' if has_img(key) else f'<div class="art">{ic({"maintenance": "calendar", "repairs": "hammer", "transformation": "home"}[g])}</div>'
+        bg = f'<div class="ph" style="background-image:url(../assets/img/{key}.webp{IMG_V})"></div>' if has_img(key) else f'<div class="art">{ic({"maintenance": "calendar", "repairs": "hammer", "transformation": "home"}[g])}</div>'
         lis = "".join(f'<li><a href="{s[0]}/">{e(T["svc"][s[0]]["name"])}</a></li>' for s in SERVICES if s[1] == g)
         pills.append(f'<div class="pillar rv">{bg}<div class="in"><div class="living-pillar-icon">{ic({"maintenance":"calendar","repairs":"home","transformation":"roller"}[g])}</div><span class="num">0{i+1} / 03</span><h3>{e(G["name"])}</h3><p>{e(G["desc"])}</p><ul>{lis}</ul></div></div>')
     out.append(f'<section><div class="wrap"><div class="sec-head rv"><p class="eyebrow">{e(H["p_eyebrow"])}</p><h2>{e(H["p_title"])}</h2><p class="lead">{e(H["p_text"])}</p></div><div class="pillars">{"".join(pills)}</div></div></section>')
     # all services
     cards = "".join(svc_card(T, s[0], "") for s in SERVICES)
-    out.append(f'<section class="stone"><div class="wrap"><div class="sec-head rv"><p class="eyebrow">{e(H["s_eyebrow"])}</p><h2>{e(H["s_title"])}</h2><p>{e(H["s_text"])}</p></div><div class="grid g3">{cards}</div></div></section>')
+    out.append(f'<section class="stone"><div class="wrap"><div class="sec-head rv"><p class="eyebrow">{e(H["s_eyebrow"])}</p><h2>{e(H["s_title"])}</h2><p>{e(H["s_text"])}</p></div><div class="grid g3">{cards}</div><p class="pic-note">{e(PIC_NOTE[T["lang"]])}</p></div></section>')
     # transformation feature
     out.append(f'''<section><div class="wrap split"><div class="media rv">{picture("kitchen", H["f_alt"], "../", icon="kitchen")}</div>
 <div class="rv"><p class="eyebrow">{e(H["f_eyebrow"])}</p><h2>{e(H["f_title"])}</h2><p class="lead">{e(H["f_text"])}</p>
@@ -456,7 +460,7 @@ def page_home(T):
     why = "".join(f'<div class="card rv"><div class="ic">{ic(icn)}</div><h3>{e(h)}</h3><p>{e(p)}</p></div>' for icn, (h, p) in zip(["users", "euro", "clock", "camera", "shield", "pin"], H["why"]))
     out.append(f'<section><div class="wrap"><div class="sec-head rv"><p class="eyebrow">{e(H["w_eyebrow"])}</p><h2>{e(H["w_title"])}</h2></div>{promises(T)}<div class="grid g3" style="margin-top:22px">{why}</div></div></section>')
     # maintenance feature
-    out.append(f'''<section class="stone"><div class="wrap split rev"><div class="media rv">{picture(None, H["m_alt"], "../", icon="calendar")}</div>
+    out.append(f'''<section class="stone"><div class="wrap split rev"><div class="media rv">{picture("maintenance", H["m_alt"], "../", icon="calendar")}</div>
 <div class="rv"><p class="eyebrow">{e(H["m_eyebrow"])}</p><h2>{e(H["m_title"])}</h2><p class="lead">{e(H["m_text"])}</p>
 <ul class="ticks">{"".join(f"<li>{e(x)}</li>" for x in H["m_list"])}</ul>
 <div class="btns"><a class="btn btn-dark" href="maintenance-plans/">{e(H["m_btn"])} {ic("arrow", "arrow")}</a></div></div></div></section>''')
