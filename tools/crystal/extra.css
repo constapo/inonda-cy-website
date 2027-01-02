@@ -43,7 +43,7 @@ html[dir=rtl] .inonda-film::after{transform:scaleX(-1)}
 
 
 
-B.has-film :is(.living-hero,.hero,.masthead){cursor:ew-resize;touch-action:pan-y}B.has-film :is(.living-hero,.hero,.masthead) :is(a,button){cursor:pointer}B.has-film :is(.living-hero,.hero,.masthead) :is(p,h1){cursor:auto}
+
 O.has-film .living-house,O.has-film .living-hotspot,S.has-film .hero>picture,S.has-film .hero>video,H.has-film .hero-media,H.has-film .hero-inset img,B.has-film :is(.future-stage-head,.future-model,.future-stage-controls){display:none!important}
 S.has-film .hero::before,H.has-film .masthead::before{display:none!important}
 O.has-film .living-stage{inset:0!important;width:auto!important;height:auto!important;pointer-events:none}O.has-film .living-hero-layout{pointer-events:none}O.has-film .living-hero-layout>*{pointer-events:auto}
@@ -53,7 +53,7 @@ B.has-film .future-stage-caption{font-size:0!important}B.has-film .future-stage-
 H.has-film .hero-inset{display:block!important}
 @media(min-width:761px){O.has-film .living-caption{left:auto!important;right:34%!important;bottom:26px!important;width:auto}}
 @media(max-width:760px){
-B.has-film .inonda-film{position:relative;inset:auto;order:2;width:100%;aspect-ratio:5/4;flex:none}B.has-film .inonda-film::after{background:linear-gradient(180deg,var(--night) 0,transparent 16%,transparent 66%,var(--night))!important}
+B.has-film .inonda-film{position:relative;inset:auto;order:-1;width:100%;aspect-ratio:5/4;flex:none}B.has-film .inonda-film::after{background:linear-gradient(180deg,var(--night) 0,transparent 16%,transparent 66%,var(--night))!important}
 
 H.has-film .masthead{display:flex!important;flex-direction:column}B.has-film :is(.living-hero-layout,.hero>.wrap,.hero-side){order:1}
 O.has-film .living-hero-layout{display:contents!important}O.has-film .living-hero-copy{order:1}O.has-film .living-selector{order:3}O.has-film .living-stage{position:static!important;min-height:0!important;height:auto!important;order:4}O.has-film .living-caption{position:static!important;text-align:center;padding:0 18px 18px}
@@ -77,3 +77,5 @@ html H .inonda-chat-toggle{right:16px!important}
 html[dir=rtl] B .inonda-chat-toggle{inset:auto auto 10px 136px!important}html[dir=rtl] H .inonda-chat-toggle{left:16px!important}}
 @media(max-width:760px){html B .inonda-chat-toggle .inonda-chat-toggle-label{width:auto!important;max-width:none!important;white-space:nowrap!important}
 B :is(.inonda-chat-toggle,.float-stack){transition:opacity .25s!important}B.row-busy :is(.inonda-chat-toggle,.float-stack){opacity:0!important;pointer-events:none!important}}
+/* phones: the film comes first, right under the menu */
+@media(max-width:760px){html B.has-film .inonda-film{aspect-ratio:3/2}html B.has-film .inonda-film::after{background:linear-gradient(180deg,transparent 62%,var(--night))!important}}

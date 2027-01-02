@@ -321,7 +321,7 @@ html[dir=rtl] .inonda-film::after{transform:scaleX(-1)}
 
 
 
-body[data-inonda-site].has-film :is(.living-hero,.hero,.masthead){cursor:ew-resize;touch-action:pan-y}body[data-inonda-site].has-film :is(.living-hero,.hero,.masthead) :is(a,button){cursor:pointer}body[data-inonda-site].has-film :is(.living-hero,.hero,.masthead) :is(p,h1){cursor:auto}
+
 body[data-inonda-site=org].has-film .living-house,body[data-inonda-site=org].has-film .living-hotspot,body[data-inonda-site=site].has-film .hero>picture,body[data-inonda-site=site].has-film .hero>video,body[data-inonda-site=homes].has-film .hero-media,body[data-inonda-site=homes].has-film .hero-inset img,body[data-inonda-site].has-film :is(.future-stage-head,.future-model,.future-stage-controls){display:none!important}
 body[data-inonda-site=site].has-film .hero::before,body[data-inonda-site=homes].has-film .masthead::before{display:none!important}
 body[data-inonda-site=org].has-film .living-stage{inset:0!important;width:auto!important;height:auto!important;pointer-events:none}body[data-inonda-site=org].has-film .living-hero-layout{pointer-events:none}body[data-inonda-site=org].has-film .living-hero-layout>*{pointer-events:auto}
@@ -331,7 +331,7 @@ body[data-inonda-site].has-film .future-stage-caption{font-size:0!important}body
 body[data-inonda-site=homes].has-film .hero-inset{display:block!important}
 @media(min-width:761px){body[data-inonda-site=org].has-film .living-caption{left:auto!important;right:34%!important;bottom:26px!important;width:auto}}
 @media(max-width:760px){
-body[data-inonda-site].has-film .inonda-film{position:relative;inset:auto;order:2;width:100%;aspect-ratio:5/4;flex:none}body[data-inonda-site].has-film .inonda-film::after{background:linear-gradient(180deg,var(--night) 0,transparent 16%,transparent 66%,var(--night))!important}
+body[data-inonda-site].has-film .inonda-film{position:relative;inset:auto;order:-1;width:100%;aspect-ratio:5/4;flex:none}body[data-inonda-site].has-film .inonda-film::after{background:linear-gradient(180deg,var(--night) 0,transparent 16%,transparent 66%,var(--night))!important}
 
 body[data-inonda-site=homes].has-film .masthead{display:flex!important;flex-direction:column}body[data-inonda-site].has-film :is(.living-hero-layout,.hero>.wrap,.hero-side){order:1}
 body[data-inonda-site=org].has-film .living-hero-layout{display:contents!important}body[data-inonda-site=org].has-film .living-hero-copy{order:1}body[data-inonda-site=org].has-film .living-selector{order:3}body[data-inonda-site=org].has-film .living-stage{position:static!important;min-height:0!important;height:auto!important;order:4}body[data-inonda-site=org].has-film .living-caption{position:static!important;text-align:center;padding:0 18px 18px}
@@ -355,6 +355,8 @@ html body[data-inonda-site=homes] .inonda-chat-toggle{right:16px!important}
 html[dir=rtl] body[data-inonda-site] .inonda-chat-toggle{inset:auto auto 10px 136px!important}html[dir=rtl] body[data-inonda-site=homes] .inonda-chat-toggle{left:16px!important}}
 @media(max-width:760px){html body[data-inonda-site] .inonda-chat-toggle .inonda-chat-toggle-label{width:auto!important;max-width:none!important;white-space:nowrap!important}
 body[data-inonda-site] :is(.inonda-chat-toggle,.float-stack){transition:opacity .25s!important}body[data-inonda-site].row-busy :is(.inonda-chat-toggle,.float-stack){opacity:0!important;pointer-events:none!important}}
+/* phones: the film comes first, right under the menu */
+@media(max-width:760px){html body[data-inonda-site].has-film .inonda-film{aspect-ratio:3/2}html body[data-inonda-site].has-film .inonda-film::after{background:linear-gradient(180deg,transparent 62%,var(--night))!important}}
 /* ---- tablets ---- */
 @media(min-width:1201px){body[data-inonda-site=org] .living-stage{inset-inline:28% 8%!important}}
 @media(min-width:761px) and (max-width:1200px){body[data-inonda-site=org] .living-hero-layout{align-items:center!important}body[data-inonda-site=org] .living-hero-copy{width:42%}body[data-inonda-site=org] .living-selector{width:212px!important;margin:0!important}body[data-inonda-site=org] .living-stage{inset:0!important;inset-inline:26% 14%!important}}
